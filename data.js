@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-11-29 00:30 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-11-29 03:18 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.49",
     "chg": "+1.60%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,726.4",
     "chg": "+2.60%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "DXY",
     "value": "104.03",
     "chg": "+0.22%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "黄金",
     "value": "3,668.50",
     "chg": "+1.33%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.08",
     "chg": "-1.59%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "BTC",
-    "value": "59,379",
-    "chg": "+0.11%",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "59,253",
+    "chg": "-0.11%",
+    "dir": "down",
+    "note": "实时 03:18 ET"
   },
   {
     "label": "VIX",
     "value": "23.81",
     "chg": "-2.99",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.94%",
     "chg": "+8.8bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.32%",
     "chg": "+9.0bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:18 ET"
   },
   {
     "label": "US 2Y",
@@ -84,7 +84,7 @@ export const markets = [
   {
     "label": "12月加息概率",
     "value": "100%",
-    "chg": "一周前 100%",
+    "chg": "一周前 90%",
     "dir": "flat",
     "note": "ZQ 期货自算 · 2026-11-27"
   }
@@ -7982,6 +7982,57 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      }
+    ]
+  },
+  {
+    "id": "fomc-2027-04-28",
+    "kind": "macro",
+    "title": "FOMC 议息决议",
+    "subtitle": "",
+    "org": "Federal Reserve",
+    "ticker": "",
+    "company": "",
+    "date": "2027-04-28T14:00:00-04:00",
+    "dateNote": "14:00 ET",
+    "dateConfirmed": true,
+    "importance": 3,
+    "tags": [
+      "FOMC"
+    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "2026-07-29",
+        "what": "FOMC 议息决议",
+        "outcome": "SPX -1.52% · 2Y -4bp"
+      },
+      {
+        "when": "2026-06-17",
+        "what": "FOMC 议息决议",
+        "outcome": "SPX -1.21% · 2Y +15bp"
+      },
+      {
+        "when": "2026-04-29",
+        "what": "FOMC 议息决议",
+        "outcome": "SPX -0.04% · 2Y +8bp"
+      }
+    ],
+    "links": [
+      {
+        "label": "FOMC 官方日历",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "官方日程",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
       }
     ]
   }
