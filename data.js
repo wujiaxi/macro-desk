@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-11-28 10:37 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-11-29 00:30 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.49",
     "chg": "+1.60%",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,726.4",
     "chg": "+2.60%",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "DXY",
-    "value": "104.01",
-    "chg": "+0.19%",
+    "value": "104.03",
+    "chg": "+0.22%",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,639.60",
-    "chg": "+0.53%",
+    "value": "3,668.50",
+    "chg": "+1.33%",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.08",
     "chg": "-1.59%",
     "dir": "down",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "BTC",
-    "value": "59,212",
-    "chg": "-1.08%",
-    "dir": "down",
-    "note": "实时 10:37 ET"
+    "value": "59,379",
+    "chg": "+0.11%",
+    "dir": "up",
+    "note": "实时 00:30 ET"
   },
   {
     "label": "VIX",
     "value": "23.81",
     "chg": "-2.99",
     "dir": "down",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.94%",
     "chg": "+8.8bp",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.32%",
     "chg": "+9.0bp",
     "dir": "up",
-    "note": "实时 10:37 ET"
+    "note": "实时 00:30 ET"
   },
   {
     "label": "US 2Y",
@@ -4955,156 +4955,6 @@ export const events = [
         "d": "依据(门槛 $22.7B / 自由流通 $11.35B / 流动性 0.75)"
       }
     }
-  },
-  {
-    "id": "conf-gev-investor-update-2026-12-08",
-    "kind": "event",
-    "title": "GE Vernova Investor Update",
-    "subtitle": "多年营收/EBITDA 指引、分红与回购授权、分部 backlog",
-    "org": "GEV",
-    "ticker": "GEV",
-    "company": "",
-    "date": "2026-12-08T09:00:00-05:00",
-    "dateEnd": null,
-    "dateNote": "日期按历年惯例推算,公司未官宣 · keynote 时间未公布,暂按开幕日 09:00 ET 显示 · 不进 SEC 备案,证据等级上限 B",
-    "dateConfirmed": false,
-    "importance": 3,
-    "tags": [
-      "investor_day",
-      "VRT",
-      "ETN",
-      "PWR"
-    ],
-    "thesis": "这场会对我意味着什么:2025 年那套 2028 目标已经被自己的执行力追上了, GEV:等会后再定,但真正的决策点在 10/28 Q3 财报而不是 12 月这场会(理由见 §6)。 真正该盯的票:VRT / ETN —— 电气化 backlog 目标若上调,是数据中心电力需求的 最可能被 price 错的事:FCF 暴涨 153% 而营收只涨 11%。市场在按「盈利能力跃升」",
-    "expectations": [
-      {
-        "name": "上调 2028 营收/EBITDA 目标,或直接换成 2030 目标",
-        "consensus": "三个目标已被追上(§3)",
-        "prior": "[推断]",
-        "range": "",
-        "note": "部分已知"
-      },
-      {
-        "name": "提高分红 / 扩大回购授权",
-        "consensus": "2025 那场做过同样动作;2026 FCF $12B",
-        "prior": "[推断]",
-        "range": "",
-        "note": "部分"
-      },
-      {
-        "name": "燃机产能路径细化(30GW in 2030 的资本开支)",
-        "consensus": "Q2 已给 2030 30GW 目标",
-        "prior": "[事实]已承诺",
-        "range": "",
-        "note": "已知"
-      },
-      {
-        "name": "电气化 backlog 新目标($60B 之后)",
-        "consensus": "2025 承诺 $30B→$60B",
-        "prior": "[推断]",
-        "range": "",
-        "note": "否"
-      },
-      {
-        "name": "多年目标更新被推迟到 2027",
-        "consensus": "CFO 交接(见 §5)",
-        "prior": "[推断]",
-        "range": "",
-        "note": "否 ← 非共识"
-      }
-    ],
-    "pricing": [],
-    "scenarios": [
-      {
-        "tag": "超预期",
-        "tone": "dove",
-        "prob": "25%",
-        "trigger": "2028 营收目标 >$58B 且 EBITDA 利润率目标 >22%(或给出完整 2030 财务框架),并主动拆分预付款对 FCF 的贡献",
-        "reaction": "目标被实质抬高且质量说清;VRT/ETN 同步走强。空仓者会后确认再建仓,不追高"
-      },
-      {
-        "tag": "符合预期",
-        "tone": "base",
-        "prob": "45%",
-        "trigger": "目标温和上调至 2028 营收 $54-57B、EBITDA 利润率 20-21%,FCF 口径继续不拆分",
-        "reaction": "已 price in 大半(卖方 FY2027 一致已 $52.74B);中性。不动,等 Q4 财报看预付款流向"
-      },
-      {
-        "tag": "低于预期",
-        "tone": "hawk",
-        "prob": "30%",
-        "trigger": "目标原样重申;或以 CFO 交接为由把多年目标更新推迟到 2027;或 FCF 暴增被确认为纯预付款",
-        "reaction": "杀估值;VRT/ETN 同步回落。观察 $859-898 区(SMA200 减 1ATR 到 SMA200)"
-      }
-    ],
-    "watch": [
-      "2028(或 2030)营收目标 · 预期 上调至 $54–57B · 利好 >$58B · 利空 原样重申或不给",
-      "2028 EBITDA 利润率目标 · 预期 20–21% · 利好 >22% · 利空 ≤20%(即不动)",
-      "累计 FCF 目标的起算年 · 预期 明确为 2026–2028 · 利好 明确口径并大幅上调 · 利空 继续含糊",
-      "预付款/合同负债对 FCF 的贡献 · 预期 不会主动披露 · 利好 主动拆分 · 利空 完全不提",
-      "分红/回购 · 预期 再次提高 · 利好 回购授权 >$15B · 利空 不动",
-      "谁讲多年财务目标 · 预期 Parks · 利好 McDonough 同台背书 · 利空 只有 Parks 讲且不提交接"
-    ],
-    "actual": [],
-    "reaction": [],
-    "verdict": "",
-    "history": [
-      {
-        "when": "2026-07-22",
-        "what": "燃机年化产能:2026Q3 达 20GW、2028 达 24GW、2030 达 30GW",
-        "outcome": "open · 到期 2026-10-28"
-      },
-      {
-        "when": "2026-07-22",
-        "what": "YE2026 燃机在手合同至少 125GW(Q2 末为 116GW)",
-        "outcome": "open · 到期 2027-02-15"
-      }
-    ],
-    "links": [
-      {
-        "label": "gevernova.com · events",
-        "url": "https://www.gevernova.com/investor-relations/events"
-      },
-      {
-        "label": "gevernova.com · press-releases",
-        "url": "https://www.gevernova.com/news/press-releases"
-      },
-      {
-        "label": "SEC 备案",
-        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001996810&type=8-K"
-      },
-      {
-        "label": "SEC 备案 · gev-20260825",
-        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000153/gev-20260825.htm"
-      },
-      {
-        "label": "SEC 备案 · gev-20260630",
-        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm"
-      }
-    ],
-    "agenda": [],
-    "readThrough": [
-      {
-        "name": "VRT",
-        "value": "数据中心电力需求(新,无卡) · 正相关,弹性 > GEV · 电气化 backlog 目标自 $60B 再上调 ⇒ 第三方确认数据中心电力需求;GEV 已有 $176B backlog 托底,弹性反而小"
-      },
-      {
-        "name": "ETN",
-        "value": "电气设备订单(新,无卡) · 正相关,弹性 > GEV · 同上;若电气化目标只重申不上调,ETN 的隐含需求曲线跟着走平"
-      },
-      {
-        "name": "PWR",
-        "value": "输配电施工 backlog(新,无卡) · 正相关,滞后 1–2 季 · 燃机 30GW in 2030 配套的并网与输电投资被量化 ⇒ 施工量可见度;只给发电侧不给并网侧 = 不触发"
-      },
-      {
-        "name": "CEG",
-        "value": "既有核电/电力售价(新,无卡) · 反向 · 燃机产能大幅上修 = 2029+ 边际电力供给增加 ⇒ 对 CEG 的长期 PPA 定价是利空;产能路径下修反而利好"
-      },
-      {
-        "name": "NVDA",
-        "value": "数据中心电力作为算力的上游约束 · 弱正相关,信号价值 > 定价价值 · GEV 的燃机在手合同(电气化 backlog 新目标($60B 之后),YE2026 ≥125GW)是「电力够不够」的实物侧读数。上修 ⇒ 电力不是 2027-28 的硬约束;下修或静默删除 ⇒ 电力约束比市场认为的更紧,这对 NVDA 是久期风险而非当季风险。⚠ 本卡不改 NVDA 任何 pillar,越界交棒 /thesis-tracker"
-      }
-    ]
   },
   {
     "id": "fomc-2026-12-09",
