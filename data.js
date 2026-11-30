@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-11-30 00:30 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-11-30 09:00 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.49",
     "chg": "+1.60%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,726.4",
     "chg": "+2.60%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "DXY",
-    "value": "104.13",
-    "chg": "-0.02%",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "104.39",
+    "chg": "+0.27%",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,689.50",
-    "chg": "-0.07%",
+    "value": "3,656.20",
+    "chg": "-1.20%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "84.21",
-    "chg": "+1.14%",
+    "value": "84.32",
+    "chg": "+0.26%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "BTC",
-    "value": "60,179",
-    "chg": "+0.40%",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "59,090",
+    "chg": "-1.42%",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "VIX",
-    "value": "23.81",
-    "chg": "-2.99",
+    "value": "23.79",
+    "chg": "-0.02",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.94%",
-    "chg": "+8.8bp",
+    "chg": "+0.3bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.32%",
-    "chg": "+9.0bp",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "chg": "-1.0bp",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 2Y",
