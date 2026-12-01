@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-01 15:00 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-01 15:30 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,80 +13,80 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,406.41",
-    "chg": "+0.93%",
+    "value": "7,407.94",
+    "chg": "+0.95%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "27,518.6",
-    "chg": "+1.72%",
+    "value": "27,531.1",
+    "chg": "+1.77%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "DXY",
-    "value": "104.73",
-    "chg": "+0.34%",
+    "value": "104.71",
+    "chg": "+0.32%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,636.40",
-    "chg": "-0.88%",
+    "value": "3,638.80",
+    "chg": "-0.81%",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "86.39",
-    "chg": "+3.14%",
+    "value": "86.26",
+    "chg": "+2.98%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "BTC",
-    "value": "60,609",
-    "chg": "+1.80%",
+    "value": "60,503",
+    "chg": "+1.62%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "VIX",
-    "value": "19.34",
-    "chg": "-2.59",
+    "value": "19.26",
+    "chg": "-2.67",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.05%",
     "chg": "+13.1bp",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.41%",
-    "chg": "+11.3bp",
+    "chg": "+11.4bp",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 2Y",
     "value": "4.69%",
     "chg": "+8.0bp",
     "dir": "up",
-    "note": "as-of 2026-11-27 · 2s10s +25bp"
+    "note": "as-of 2026-11-27 · 2s10s +19bp"
   },
   {
     "label": "12月加息概率",
     "value": "100%",
     "chg": "一周前 90%",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-11-27"
+    "note": "ZQ 期货自算 · 2026-11-30"
   }
 ];
 
@@ -7807,6 +7807,141 @@ export const events = [
     "labels": {
       "noScenarios": true,
       "programFilled": true
+    }
+  },
+  {
+    "id": "rebal-flow-window-2027-03-31-all",
+    "kind": "macro",
+    "ticker": "",
+    "company": "",
+    "title": "季末再平衡窗口",
+    "subtitle": "资金流窗口·2027Q1",
+    "org": "全市场",
+    "date": "2027-03-31T16:00:00-04:00",
+    "dateNote": "规则算出的日期,非估计值",
+    "dateConfirmed": true,
+    "importance": 3,
+    "tags": [
+      "index",
+      "flow_window"
+    ],
+    "thesis": "养老金/目标日期基金按目标权重回补。方向不固定 —— 取决于本季股债相对表现,股票跑赢越多越要卖股买债。",
+    "watch": [
+      "⚠️ 不许默认「季末=买盘」,先看本季股债相对表现",
+      "⚠️ 资金流规模若无一手来源,写「未取到」,不许编"
+    ],
+    "expectations": [],
+    "pricing": [
+      {
+        "name": "本季漂移",
+        "value": "—",
+        "note": "这一季还没开始,上一个季末收盘后才起算"
+      }
+    ],
+    "scenarios": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "n=91",
+        "what": "全部的季末",
+        "outcome": "季末前 3 日:标普 +0.03%(上涨 54%)· 股减债 -0.14pp(t -0.79)· 季初 3 日标普 +0.38%"
+      },
+      {
+        "when": "n=62",
+        "what": "股票超配(应卖股)的季末",
+        "outcome": "季末前 3 日:标普 +0.02%(上涨 50%)· 股减债 -0.11pp(t -0.72)· 季初 3 日标普 +0.29%"
+      },
+      {
+        "when": "n=29",
+        "what": "股票低配(应买股)的季末",
+        "outcome": "季末前 3 日:标普 +0.06%(上涨 62%)· 股减债 -0.22pp(t -0.46)· 季初 3 日标普 +0.56%"
+      },
+      {
+        "when": "n=17",
+        "what": "大幅超配 ≥2.0pp的季末",
+        "outcome": "季末前 3 日:标普 +0.18%(上涨 53%)· 股减债 -0.02pp(t -0.09)· 季初 3 日标普 +0.32%"
+      },
+      {
+        "when": "n=7",
+        "what": "大幅低配 ≤-2.0pp的季末",
+        "outcome": "季末前 3 日:标普 -1.17%(上涨 29%)· 股减债 -1.72pp(t -1.65)· 季初 3 日标普 +1.01%"
+      },
+      {
+        "when": "2026-09-30",
+        "what": "股票超配 +1.53pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 -1.13% · 股减债 -0.52pp · 季初 3 日标普 +1.60%"
+      },
+      {
+        "when": "2026-06-30",
+        "what": "股票超配 +2.70pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 +1.70% · 股减债 +1.97pp · 季初 3 日标普 +0.60%"
+      },
+      {
+        "when": "2026-03-31",
+        "what": "股票超配 -1.10pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 +0.81% · 股减债 +0.08pp · 季初 3 日标普 +1.32%"
+      },
+      {
+        "when": "2025-12-31",
+        "what": "股票超配 +0.66pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 -1.22% · 股减债 -1.05pp · 季初 3 日标普 +1.45%"
+      },
+      {
+        "when": "2025-09-30",
+        "what": "股票超配 +1.14pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 +1.24% · 股减债 +0.98pp · 季初 3 日标普 +0.46%"
+      },
+      {
+        "when": "2025-06-30",
+        "what": "股票超配 +1.81pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 +1.77% · 股减债 +1.37pp · 季初 3 日标普 +1.21%"
+      },
+      {
+        "when": "2025-03-31",
+        "what": "股票超配 -1.14pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 -1.62% · 股减债 -2.34pp · 季初 3 日标普 -4.06%"
+      },
+      {
+        "when": "2024-12-31",
+        "what": "股票超配 +1.96pp(季末前 3 日量)",
+        "outcome": "季末前 3 日标普 -2.54% · 股减债 -2.60pp · 季初 3 日标普 +1.58%"
+      }
+    ],
+    "readThrough": [],
+    "links": [
+      {
+        "label": "标普指数方法论",
+        "url": "https://www.spglobal.com/spdji/en/documents/methodologies/methodology-sp-us-indices.pdf"
+      },
+      {
+        "label": "纳斯达克100 方法论",
+        "url": "https://indexes.nasdaqomx.com/docs/methodology_NDX.pdf"
+      }
+    ],
+    "consensus": {},
+    "segments": {},
+    "guidance": {},
+    "options": {},
+    "valuation": [],
+    "targets": {},
+    "afterHours": {
+      "move": "",
+      "note": ""
+    },
+    "labels": {
+      "noScenarios": true,
+      "programFilled": true,
+      "pricing": "程序数字 · 本季漂移(每日收盘后更新)",
+      "history": "03 — 历史同类回看 · 季末(程序算;|t|<2 视为与零无区别;价格现象,不是资金流测量)",
+      "actCols": {
+        "a": "项目",
+        "b": "实际",
+        "c": "事前方向判断",
+        "d": "—",
+        "e": "方向对不对"
+      }
     }
   },
   {
