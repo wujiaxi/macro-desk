@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-02 15:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-02 15:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,417.60",
-    "chg": "+0.17%",
+    "value": "7,418.78",
+    "chg": "+0.18%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "27,465.4",
-    "chg": "-0.20%",
+    "value": "27,480.7",
+    "chg": "-0.14%",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "DXY",
-    "value": "104.85",
-    "chg": "+0.17%",
+    "value": "104.83",
+    "chg": "+0.15%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,686.30",
-    "chg": "+1.66%",
+    "value": "3,690.60",
+    "chg": "+1.78%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "87.06",
-    "chg": "+0.44%",
+    "value": "87.01",
+    "chg": "+0.38%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "BTC",
-    "value": "59,736",
-    "chg": "+0.17%",
+    "value": "59,706",
+    "chg": "+0.12%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "VIX",
-    "value": "18.51",
-    "chg": "-0.74",
+    "value": "18.36",
+    "chg": "-0.89",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.08%",
-    "chg": "+2.4bp",
+    "chg": "+2.2bp",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.43%",
-    "chg": "+1.1bp",
+    "chg": "+1.0bp",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 2Y",
@@ -86,7 +86,7 @@ export const markets = [
     "value": "100%",
     "chg": "一周前 100%",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-11-30"
+    "note": "ZQ 期货自算 · 2026-12-01"
   }
 ];
 
@@ -4871,6 +4871,80 @@ export const events = [
         "d": "依据(门槛 $22.7B / 自由流通 $11.35B / 流动性 0.75)"
       },
       "readThrough": "前瞻判定 · 卡片原文(2026-11-29 03:55 写;数字以程序表为准)"
+    }
+  },
+  {
+    "id": "nvda-catalyst-2026-12-04",
+    "kind": "earnings",
+    "ticker": "NVDA",
+    "company": "NVDA",
+    "title": "NVDA 财报",
+    "subtitle": "FQ3 10-Q 法定截止",
+    "org": "",
+    "date": "2026-12-04T16:05:00-05:00",
+    "dateNote": "日期取自论点卡催化剂,未经公司确认",
+    "dateConfirmed": false,
+    "importance": 3,
+    "tags": [
+      "催化剂"
+    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "2026-05-20",
+        "what": "EPS 意外 +5.5% · 实际 1.87 vs 预期 1.77",
+        "outcome": "次日 -1.77%（大 beat 5–10%）"
+      },
+      {
+        "when": "2026-02-25",
+        "what": "EPS 意外 +5.3% · 实际 1.62 vs 预期 1.54",
+        "outcome": "次日 -5.46%（大 beat 5–10%）"
+      },
+      {
+        "when": "2025-11-19",
+        "what": "EPS 意外 +3.5% · 实际 1.3 vs 预期 1.26",
+        "outcome": "次日 -3.15%（中 beat 2–5%）"
+      }
+    ],
+    "links": [],
+    "consensus": {},
+    "segments": [],
+    "guidance": {},
+    "options": {},
+    "valuation": [
+      {
+        "name": "基准收盘价",
+        "value": "$125.53"
+      },
+      {
+        "name": "概率加权目标价",
+        "value": "$217.35"
+      },
+      {
+        "name": "压力调整底线",
+        "value": "$152.86"
+      },
+      {
+        "name": "安全边际",
+        "value": "+21.77%"
+      }
+    ],
+    "targets": {
+      "low": "$127",
+      "avg": "$217",
+      "high": "$314",
+      "n": "本站三情景加权 · 卖方一致 $230.00"
+    },
+    "afterHours": {
+      "move": "",
+      "note": ""
     }
   },
   {
