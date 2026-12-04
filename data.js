@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-04 16:10 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-04 16:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,70 +16,70 @@ export const markets = [
     "value": "7,297.07",
     "chg": "-1.48%",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,895.4",
     "chg": "-2.63%",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "DXY",
-    "value": "104.92",
-    "chg": "-0.16%",
+    "value": "104.94",
+    "chg": "-0.14%",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,810.40",
-    "chg": "+3.05%",
+    "value": "3,809.20",
+    "chg": "+3.02%",
     "dir": "up",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "83.20",
-    "chg": "-0.44%",
+    "value": "83.01",
+    "chg": "-0.67%",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "BTC",
-    "value": "48,295",
-    "chg": "-8.46%",
+    "value": "47,913",
+    "chg": "-9.18%",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "VIX",
-    "value": "21.78",
-    "chg": "+3.33",
+    "value": "21.67",
+    "chg": "+3.22",
     "dir": "up",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.02%",
     "chg": "-5.4bp",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
     "chg": "-4.0bp",
     "dir": "down",
-    "note": "实时 16:10 ET"
+    "note": "实时 16:30 ET"
   },
   {
     "label": "US 2Y",
     "value": "4.86%",
-    "chg": "+2.0bp",
-    "dir": "up",
-    "note": "as-of 2026-12-02 · 2s10s +22bp"
+    "chg": "+0.0bp",
+    "dir": "flat",
+    "note": "as-of 2026-12-03 · 2s10s +22bp"
   },
   {
     "label": "12月加息概率",
