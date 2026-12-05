@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-04 22:32 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-04 22:44 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.07",
     "chg": "-1.48%",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,895.4",
     "chg": "-2.63%",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "DXY",
-    "value": "104.94",
-    "chg": "-0.13%",
+    "value": "104.90",
+    "chg": "-0.17%",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "黄金",
     "value": "3,820.10",
     "chg": "+3.31%",
     "dir": "up",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.07",
     "chg": "-0.60%",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "BTC",
-    "value": "44,338",
-    "chg": "-1.53%",
+    "value": "43,990",
+    "chg": "-2.31%",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "VIX",
     "value": "21.67",
     "chg": "+3.22",
     "dir": "up",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.02%",
     "chg": "-5.4bp",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
     "chg": "-4.0bp",
     "dir": "down",
-    "note": "实时 22:32 ET"
+    "note": "实时 22:44 ET"
   },
   {
     "label": "US 2Y",
@@ -5058,11 +5058,114 @@ export const events = [
       "FOMC",
       "点阵图"
     ],
-    "thesis": "",
-    "expectations": [],
-    "pricing": [],
-    "scenarios": [],
-    "watch": [],
+    "thesis": "这次加 25 个基点几乎没有悬念(期货定价 100%;上次会议以来留下讲稿的九位票委里,六位明说还要再加),所以这一步本身不带信息。要看的是点阵图给 2027 年画几次加息:市场已经押了大约两次半,委员会 9 月时一次都没画,而唯一公开给过次数的票委说的是「至少再加两次,然后停下来评估」—— 点阵大概率上移,但很可能追不上市场;真正的分歧会落在主席在发布会上认不认「还不够紧」。",
+    "expectations": [
+      {
+        "name": "决议(bp,相对 3.75-4.00 区间)",
+        "consensus": "25.0bp",
+        "prior": "0bp",
+        "range": "0.0bp ~ 50.0bp",
+        "note": "权重 20%"
+      },
+      {
+        "name": "2027 年末点阵中位(%)",
+        "consensus": "4.4%",
+        "prior": "",
+        "range": "4.2% ~ 4.6%",
+        "note": "core · 权重 25%"
+      },
+      {
+        "name": "鹰派异议票数(主张一次加 50bp 者)",
+        "consensus": "0.4 票",
+        "prior": "",
+        "range": "0.0 票 ~ 1.0 票",
+        "note": "权重 10%"
+      },
+      {
+        "name": "长期利率点阵中位(%)",
+        "consensus": "3.2%",
+        "prior": "",
+        "range": "3.1% ~ 3.3%",
+        "note": "权重 5%"
+      },
+      {
+        "name": "SEP 2027 年核心 PCE 通胀中位(%)",
+        "consensus": "2.6%",
+        "prior": "",
+        "range": "2.5% ~ 2.7%",
+        "note": "权重 10%"
+      }
+    ],
+    "pricing": [
+      {
+        "name": "本次会议隐含变动",
+        "value": "+26bp",
+        "note": "ZQ 自算 · 2026-12-03"
+      },
+      {
+        "name": "P(加息 25bp)",
+        "value": "100%",
+        "note": ""
+      },
+      {
+        "name": "期货已定价(bp)",
+        "value": "25.7",
+        "note": "2026-12-03"
+      },
+      {
+        "name": "SPX 事前 21 日 run-up",
+        "value": "-5.09%",
+        "note": "噪声带 ±0.75"
+      },
+      {
+        "name": "2Y 事前 21 日 run-up",
+        "value": "+27bp",
+        "note": "噪声带 ±5.0"
+      }
+    ],
+    "scenarios": [
+      {
+        "tag": "行动+鹰",
+        "tone": "hawk",
+        "prob": "50%",
+        "trigger": "决议(bp,相对 3.75-4.00 区间) ≥ 25 且 (决议(bp,相对 3.75-4.00 区间) ≥ 50 或 2027 年末点阵中位(%) ≥ 4.6 或 声明措辞 diff(vs 2026-10-28) 判为利空 或 发布会基调(第二段,14:30) 判为利空)",
+        "reaction": "2Y +7bp · 10Y +4bp · DXY +0.30% · SPX -0.90% · NDX -1.40%"
+      },
+      {
+        "tag": "行动+鸽",
+        "tone": "dove",
+        "prob": "46%",
+        "trigger": "决议(bp,相对 3.75-4.00 区间) ≥ 25 且 决议(bp,相对 3.75-4.00 区间) < 50 且 2027 年末点阵中位(%) < 4.6 且 声明措辞 diff(vs 2026-10-28) ≠ 'bear' 且 发布会基调(第二段,14:30) ≠ 'bear'",
+        "reaction": "2Y -6bp · 10Y -4bp · DXY -0.30% · SPX +0.80% · NDX +1.20%"
+      },
+      {
+        "tag": "按兵+鹰",
+        "tone": "hawk",
+        "prob": "2%",
+        "trigger": "决议(bp,相对 3.75-4.00 区间) ≤ 0 且 (声明措辞 diff(vs 2026-10-28) 判为利空 或 发布会基调(第二段,14:30) 判为利空)",
+        "reaction": "2Y -10bp · 10Y -3bp · DXY -0.40% · SPX +0.30% · NDX +0.40%"
+      },
+      {
+        "tag": "按兵+鸽",
+        "tone": "dove",
+        "prob": "2%",
+        "trigger": "决议(bp,相对 3.75-4.00 区间) ≤ 0 且 声明措辞 diff(vs 2026-10-28) ≠ 'bear' 且 发布会基调(第二段,14:30) ≠ 'bear'",
+        "reaction": "2Y -20bp · 10Y -8bp · DXY -0.80% · SPX +0.80% · NDX +1.20%"
+      }
+    ],
+    "watch": [
+      "声明措辞 diff(vs 2026-10-28) — 利好: 保留 The accumulation of more information will help the Committee determine the policy stance 这种逐次会议的观望句且不加任何后续收紧指引;或给 Inflation remains elevated 加上改善类限定;或把就业句从 Job gains have kept pace with the workforce 下调(承认 11 月非农走弱) — 利空: 新增后续收紧的前瞻指引(further increases / additional firming / ongoing increases will likely be appropriate 一类);或把通胀句升级(has moved up / has broadened);或删去把不确定性归因于 geopolitical developments 的外生表述 -- 在本加息周期里删掉外生归因等于货币政策认领通胀,判 bear,不许照降息周期模板判为利好",
+      "发布会基调(第二段,14:30) — 利好: 主席表示这一步之后要停下来评估(take stock / pause to assess),或称金融条件已经偏紧、政策已接近或进入限制性;或主动把 11 月非农新增为负说成需要重视的走弱;或明说点阵里 2027 的加息不是承诺 — 利空: 主席表示这一步之后政策仍不具限制性、还需要更多,或把 1 月会议说成 live,或不排除更大步幅;或认可市场对 2027 的加息定价。仅仅复述 10/28 的 I'm unwilling 且 unable to call them tight 不算(那是复述不是新披露)",
+      "决议(bp) · 预期 +25(至 4.00–4.25) · 利好 0(维持) · 利空 +50",
+      "2027 年末点阵中位 · 预期 4.4 · 利好 ≤4.2 · 利空 ≥4.6",
+      "长期利率点阵中位 · 预期 3.2 · 利好 ≤3.1 · 利空 ≥3.3",
+      "鹰派异议票数(主张 50bp) · 预期 模态 0(概率和 0.4) · 利好 0 · 利空 ≥1",
+      "声明措辞 diff(vs 10/28) · 预期 定性 · 利好 保留「accumulation of more information」式观望句、不加后续指引;或下调就业句 · 利空 加上 further / additional 类收紧指引;或升级通胀句;或删掉外生归因",
+      "[14:30] 发布会基调 · 预期 定性 · 利好 说这一步之后要停下来评估;或称条件已偏紧;或主动提非农走弱 · 利空 说仍不够紧、1 月 live、不排除更大步幅;或认可市场对 2027 的定价(复述 10/28 的「不能叫紧」不算)",
+      "SEP 2027 核心 PCE 中位 · 预期 2.6 · 利好 ≤2.5 · 利空 ≥2.7",
+      "(只读不设论点)SEP 2026 核心 PCE / 失业率 / 2028 点阵 · 预期 9 月:3.4 / 4.1 / 3.9 · 利好 — · 利空 —",
+      "资产负债表措辞 · 预期 无变化 · 利好 — · 利空 加快缩表"
+    ],
     "actual": [],
     "reaction": [],
     "verdict": "",
