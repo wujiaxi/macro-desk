@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-05 16:25 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-05 17:04 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.07",
     "chg": "-1.48%",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,895.4",
     "chg": "-2.63%",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "DXY",
     "value": "104.90",
     "chg": "-0.17%",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "黄金",
     "value": "3,783.30",
     "chg": "+2.32%",
     "dir": "up",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.15",
     "chg": "-0.50%",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "BTC",
-    "value": "43,526",
-    "chg": "-4.15%",
+    "value": "43,863",
+    "chg": "-3.40%",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "VIX",
     "value": "21.67",
     "chg": "+3.22",
     "dir": "up",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.02%",
     "chg": "-5.4bp",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
     "chg": "-4.0bp",
     "dir": "down",
-    "note": "实时 16:25 ET"
+    "note": "实时 17:04 ET"
   },
   {
     "label": "US 2Y",
@@ -4388,9 +4388,63 @@ export const events = [
       "Trainium 外部销售(\"late in 2027\") · 预期 不主动提,或原样重申 · 利好 提前,或给出形态与首批外部客户 · 利空 推迟,或换成更模糊的措辞",
       "12-01、12-03 11:30–16:00 美东的分时 · 预期 AMZN 波幅在 ATR($11.29)之内;期权给的 12-01+12-02 两日约 ±4.2% · 利好 —— · 利空 收盘破 $237.22(AMZN 卡止损,距 11-20 收盘 -3.9%)"
     ],
-    "actual": [],
-    "reaction": [],
-    "verdict": "",
+    "actual": [
+      {
+        "name": "Trainium4 路线更新(规格、时间表、NVLink Fusion)",
+        "actual": "规格上修,时间只是收窄,没有点名首批客户、部署规模和设计伙伴。Garman(12-01)与 Diamant(12-03)原话:相对 Trainium3,FP4 算力 10 倍(去年说至少 6 倍)、内存带宽 5 倍(去年 4 倍),另给内存容量 2 倍、能效 2 倍、片间互连带宽 2 倍、单系统可紧耦合 1,000 颗以上;2027 年下半年可用。时间不算新增:2026-02-27 官方稿已写 2027 年起交付,04-29 Jassy 说约 18 个月后广泛可用,这次是把它收窄成下半年。FP8 倍数没有更新。两场 keynote 逐字稿、官方芯片稿、官方简报里 NVLink Fusion 与 MGX 机架均 0 次出现,事前写的利空条件之一(该口径消失)在一手材料里命中,只有二手转述(SemiAnalysis)说它还是一个可选项。本条按路线图本身强弱裁利好,NVLink Fusion 那一半在 §12 对 NVDA 单独裁,理由见 §13",
+        "consensus": "复述 2025-12 已公开的规格(FP8 至少 3 倍、内存带宽 4 倍、支持 NVLink Fusion),不给 GA 日期",
+        "prior": "",
+        "surprise": "利好",
+        "dir": "up"
+      },
+      {
+        "name": "非 AI 实验室的规模化 Trainium 客户(亚马逊论点卡「关联方循环需求」的裁决窗口)",
+        "actual": "点名了若干客户,都没给规模;而且台上点名的直接用户全是做模型的公司或亚马逊自家业务:AI 初创 Odyssey、Decart、Cartesia、RadixArk(Garman),RunwayML(官方芯片稿),自家的 Prime Video。另有一句「八成财富 100 强通过 Bedrock 用到 Trainium」,这是间接使用(客户选的是 Bedrock,不是芯片),04-29 电话会已说过近八成财富 100 强在用 Bedrock。Q2 电话会点过名的 Uber、Pinterest 这次台上没有出现。没有任何一家非 AI 实验室客户给出吉瓦、芯片数或金额",
+        "consensus": "点名若干 Trainium 客户,但不给规模数字",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      },
+      {
+        "name": "Trainium 对 AWS 外部提供(late in 2027)口径",
+        "actual": "五场 keynote 逐字稿、官方芯片稿、官方简报都没有提对外提供 Trainium。按事前写死的规则记为弱静默,台账不核销。承诺本身没有撤回的迹象:会前两天(11-29)Bloomberg 刊出对负责人 Peter DeSantis 的采访,据二手转述仍是 2027 年底起发货、先卖整机系统而不是单颗芯片(Bloomberg 原文未取到,不作裁决依据)",
+        "consensus": "重申,口径不变",
+        "prior": "",
+        "surprise": "利空",
+        "dir": "down"
+      },
+      {
+        "name": "OpenAI(Sam Altman 登台)在 AWS 上的用量表述",
+        "actual": "Altman 登台约 8 分钟,讲的是 OpenAI 模型在 Bedrock 上的需求超出预期、GPT-6 Cyber 当天上 Bedrock、最多 2,500 万美元的 AWS 抵用额度、双方联合派驻工程师。他说 OpenAI 也是 AWS 的客户,举的例子是 Graviton(CPU)。台上没有出现 Trainium,也没有任何新的承诺金额。官方芯片稿写了 OpenAI 已承诺自 2027 年起使用 2 吉瓦 Trainium 容量,这是 2026-02-27 官方稿的原样复述",
+        "consensus": "合作复述,无新承诺金额,也无 Trainium 用量",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      }
+    ],
+    "reaction": [
+      {
+        "asset": "AMZN",
+        "d0": "+1.82%",
+        "d1": "+1.45%"
+      },
+      {
+        "asset": "NVDA",
+        "d0": "+1.37%",
+        "d1": "+2.70%"
+      },
+      {
+        "asset": "AVGO",
+        "d0": "+3.83%",
+        "d1": "+5.41%"
+      },
+      {
+        "asset": "QQQ",
+        "d0": "+1.10%",
+        "d1": "+1.80%"
+      }
+    ],
+    "verdict": "判定:这场会对亚马逊股价是「当天小利好,三天内还回去」;对我盯的几只芯片股,没有给出能下结论的新信息。 全场唯一的实质增量,是亚马逊下一代自研 AI 芯片 Trainium4 的性能目标从「至少 6 倍」上调到「10 倍」。我会前最想知道的三件事:谁在帮它设计这颗芯片、有没有不是 AI 实验室的大客户、OpenAI 会不会在台上说用它,一件都没有答案。 凭哪几个数: ① Trainium4 相对现款的算力目标由 6 倍上调到 10 倍,内存带宽由 4 倍上调到 5 倍,2027 年下半年可用(AWS 首席执行官 Garman 与芯片总架构师 Diamant 的原话)。时间不是新消息:今年 2 月官方稿已经写了 2027 年交付,4 月亚马逊 CEO 说过「约 18 个月后」。② 12 月 1 日主旨演讲那四个半小时(美东 11:30 到 16:00)亚马逊涨 2.41%,纳指 100 ETF 涨 0.39%;但 12 月 4 日收在 254.52 美元,回到会前(11 月 27 日 254.12 美元)。③ AWS 说未来两年再部署 200 万颗英伟达 GPU,英伟达最新一代(Vera Rubin)的云实例当天开卖。④ 台上点名在用 Trainium 的客户是 4 家 AI 初创公司加亚马逊自家的 Prime Video,没有一家给出用量;OpenAI 首席执行官上台约 8 分钟,没有提 Trainium。 对市场什么意思: 对亚马逊,自研芯片的路线比去年说的更强,但「除了 AI 实验室,还有谁在大规模用它」仍然没有答案,下一个能回答的场合是 2 月初的四季度财报。对英伟达,两头的消息都有:亚马逊自研芯片更强了(份额压力),同一场会上亚马逊又说两年再买 200 万颗 GPU(需求);去年说的「Trainium4 会接入英伟达的互连技术 NVLink Fusion」,今年在两场主旨演讲和官方稿里都没有再出现。对 Marvell,亚马逊没有点名任何设计伙伴,这个问题继续悬着。 可信度边界: 全部来自亚马逊官方稿与主旨演讲,不进 SEC 备案;演讲原话取自第三方整理的逐字稿,没有逐句对录像。Trainium4 的数字是目标值(官方稿用词是 on track),芯片还没有上市。12 月 1 日同一天还有英伟达自己的大会和 Marvell 的财报,芯片股那几天的涨跌不能算到这场会头上。",
     "history": [],
     "links": [
       {
@@ -4408,6 +4462,14 @@ export const events = [
       {
         "label": "aws.amazon.com · keynotes",
         "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      {
+        "label": "aboutamazon.com · aws-trainium3sr-ai-inference-chip",
+        "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+      },
+      {
+        "label": "singjupost.com",
+        "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/"
       }
     ],
     "agenda": [
