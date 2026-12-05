@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-05 00:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-05 03:38 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.07",
     "chg": "-1.48%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,895.4",
     "chg": "-2.63%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "DXY",
     "value": "104.90",
     "chg": "-0.17%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "黄金",
     "value": "3,783.30",
     "chg": "+2.32%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.15",
     "chg": "-0.50%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "BTC",
-    "value": "44,955",
-    "chg": "-1.00%",
+    "value": "45,112",
+    "chg": "-0.65%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "VIX",
     "value": "21.67",
     "chg": "+3.22",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.02%",
     "chg": "-5.4bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
     "chg": "-4.0bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:38 ET"
   },
   {
     "label": "US 2Y",
@@ -4794,6 +4794,11 @@ export const events = [
         "asset": "纳斯达克100",
         "d0": "-2.59%",
         "d1": ""
+      },
+      {
+        "asset": "DXY",
+        "d0": "-0.13%",
+        "d1": ""
       }
     ],
     "verdict": "",
@@ -4918,7 +4923,23 @@ export const events = [
     "pricing": [],
     "scenarios": [],
     "actual": [],
-    "reaction": [],
+    "reaction": [
+      {
+        "asset": "S&P 500",
+        "d0": "-1.47%",
+        "d1": ""
+      },
+      {
+        "asset": "纳斯达克100",
+        "d0": "-2.59%",
+        "d1": ""
+      },
+      {
+        "asset": "DXY",
+        "d0": "-0.13%",
+        "d1": ""
+      }
+    ],
     "verdict": "",
     "history": [],
     "readThrough": [
@@ -4966,80 +4987,6 @@ export const events = [
         "d": "依据(门槛 $22.7B / 自由流通 $11.35B / 流动性 0.75)"
       },
       "readThrough": "前瞻判定 · 卡片原文(2026-11-29 03:55 写;数字以程序表为准)"
-    }
-  },
-  {
-    "id": "nvda-catalyst-2026-12-04",
-    "kind": "earnings",
-    "ticker": "NVDA",
-    "company": "NVDA",
-    "title": "NVDA 财报",
-    "subtitle": "FQ3 10-Q 法定截止",
-    "org": "",
-    "date": "2026-12-04T16:05:00-05:00",
-    "dateNote": "日期取自论点卡催化剂,未经公司确认",
-    "dateConfirmed": false,
-    "importance": 3,
-    "tags": [
-      "催化剂"
-    ],
-    "thesis": "",
-    "expectations": [],
-    "pricing": [],
-    "scenarios": [],
-    "watch": [],
-    "actual": [],
-    "reaction": [],
-    "verdict": "",
-    "history": [
-      {
-        "when": "2026-05-20",
-        "what": "EPS 意外 +5.5% · 实际 1.87 vs 预期 1.77",
-        "outcome": "次日 -1.77%（大 beat 5–10%）"
-      },
-      {
-        "when": "2026-02-25",
-        "what": "EPS 意外 +5.3% · 实际 1.62 vs 预期 1.54",
-        "outcome": "次日 -5.46%（大 beat 5–10%）"
-      },
-      {
-        "when": "2025-11-19",
-        "what": "EPS 意外 +3.5% · 实际 1.3 vs 预期 1.26",
-        "outcome": "次日 -3.15%（中 beat 2–5%）"
-      }
-    ],
-    "links": [],
-    "consensus": {},
-    "segments": [],
-    "guidance": {},
-    "options": {},
-    "valuation": [
-      {
-        "name": "基准收盘价",
-        "value": "$125.53"
-      },
-      {
-        "name": "概率加权目标价",
-        "value": "$217.35"
-      },
-      {
-        "name": "压力调整底线",
-        "value": "$152.86"
-      },
-      {
-        "name": "安全边际",
-        "value": "+21.77%"
-      }
-    ],
-    "targets": {
-      "low": "$127",
-      "avg": "$217",
-      "high": "$314",
-      "n": "本站三情景加权 · 卖方一致 $230.00"
-    },
-    "afterHours": {
-      "move": "",
-      "note": ""
     }
   },
   {
@@ -5397,11 +5344,86 @@ export const events = [
     "tags": [
       "CPI"
     ],
-    "thesis": "",
-    "expectations": [],
-    "pricing": [],
-    "scenarios": [],
-    "watch": [],
+    "thesis": "这份通胀数据排在十二月议息决议的第二天早上,十二月那次加息已成定局,它能改的是明年一月和三月还加不加。能查到的预期栏写的是核心环比 0.2%,但真金白银的预测市场给「再印一个 0.3%」的概率将近一半 —— 真正的门槛正好压在 0.2 与 0.3 的四舍五入分界上,印哪一边都不算大意外;按概率加权之后,利率、美元、股指的落点都接近零,不值得押方向。会让市场真动起来的是两条尾巴:印 0.4 及以上(约一成),或印 0.1 及以下(约一成半)。另有两个会刷屏但不该当信号的数:汽油大跌会把总通胀环比拉成负数;去年停摆压低了基数,核心同比会从 2.6% 机械跳到 2.9% 上下。",
+    "expectations": [
+      {
+        "name": "核心 CPI 环比(%)",
+        "consensus": "0.2%",
+        "prior": "0.3%",
+        "range": "0.1% ~ 0.3%",
+        "note": "core · 权重 50%"
+      },
+      {
+        "name": "headline CPI 环比(%)",
+        "consensus": "-0.1%",
+        "prior": "",
+        "range": "-0.3% ~ 0.1%",
+        "note": "权重 10%"
+      },
+      {
+        "name": "shelter 环比(%)",
+        "consensus": "0.3%",
+        "prior": "",
+        "range": "0.2% ~ 0.4%",
+        "note": "权重 15%"
+      },
+      {
+        "name": "supercore 环比(核心服务 ex 住房,派生)(%)",
+        "consensus": "0.3%",
+        "prior": "",
+        "range": "0.2% ~ 0.4%",
+        "note": "权重 20%"
+      },
+      {
+        "name": "核心 CPI 同比 NSA(%)",
+        "consensus": "2.9%",
+        "prior": "",
+        "range": "2.7% ~ 3.1%",
+        "note": "权重 5%"
+      }
+    ],
+    "pricing": [
+      {
+        "name": "SPX 事前 21 日 run-up",
+        "value": "-5.09%",
+        "note": "噪声带 ±0.47"
+      },
+      {
+        "name": "2Y 事前 21 日 run-up",
+        "value": "+27bp",
+        "note": "噪声带 ±4.0"
+      }
+    ],
+    "scenarios": [
+      {
+        "tag": "偏热",
+        "tone": "hawk",
+        "prob": "48%",
+        "trigger": "核心 CPI 环比(%) ≥ 0.3",
+        "reaction": "2Y +7bp · 10Y +4bp · DXY +0.30% · SPX -0.70% · NDX -1.10%"
+      },
+      {
+        "tag": "符合预期",
+        "tone": "base",
+        "prob": "35%",
+        "trigger": "0.1 < 核心 CPI 环比(%) < 0.3",
+        "reaction": "2Y -4bp · 10Y -3bp · DXY -0.15% · SPX +0.50% · NDX +0.80%"
+      },
+      {
+        "tag": "偏冷",
+        "tone": "dove",
+        "prob": "17%",
+        "trigger": "核心 CPI 环比(%) ≤ 0.1",
+        "reaction": "2Y -12bp · 10Y -8bp · DXY -0.55% · SPX +1.20% · NDX +1.80%"
+      }
+    ],
+    "watch": [
+      "核心 CPI 环比(公布一位小数) · 预期 0.2 · 利好 ≤0.1 · 利空 ≥0.3",
+      "headline 环比 · 预期 -0.1 · 利好 ≤-0.3 · 利空 ≥0.1",
+      "shelter 环比 · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
+      "supercore(派生,§2.2 公式,填三位) · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
+      "核心同比(NSA) · 预期 2.9 · 利好 ≤2.7 · 利空 ≥3.1"
+    ],
     "actual": [],
     "reaction": [],
     "verdict": "",
