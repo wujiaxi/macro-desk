@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-05 03:41 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-05 11:14 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,297.07",
     "chg": "-1.48%",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,895.4",
     "chg": "-2.63%",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "DXY",
     "value": "104.90",
     "chg": "-0.17%",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "黄金",
     "value": "3,783.30",
     "chg": "+2.32%",
     "dir": "up",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "WTI 原油",
     "value": "83.15",
     "chg": "-0.50%",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "BTC",
-    "value": "45,144",
-    "chg": "-0.58%",
+    "value": "41,986",
+    "chg": "-7.54%",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "VIX",
     "value": "21.67",
     "chg": "+3.22",
     "dir": "up",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.02%",
     "chg": "-5.4bp",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
     "chg": "-4.0bp",
     "dir": "down",
-    "note": "实时 03:41 ET"
+    "note": "实时 11:14 ET"
   },
   {
     "label": "US 2Y",
@@ -86,7 +86,7 @@ export const markets = [
     "value": "100%",
     "chg": "一周前 100%",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-12-03"
+    "note": "ZQ 期货自算 · 2026-12-04"
   }
 ];
 
@@ -5046,8 +5046,8 @@ export const events = [
     "pricing": [
       {
         "name": "本次会议隐含变动",
-        "value": "+26bp",
-        "note": "ZQ 自算 · 2026-12-03"
+        "value": "+25bp",
+        "note": "ZQ 自算 · 2026-12-04"
       },
       {
         "name": "P(加息 25bp)",
