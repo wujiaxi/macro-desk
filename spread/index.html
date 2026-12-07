@@ -470,7 +470,7 @@ function lrFmt(v,unit){
   if(v==null||!isFinite(v)) return "—";
   if(unit==="T"&&Math.abs(v)<0.1) return (v*1e4).toFixed(0)+"亿";   // 逆回购只剩十几亿美元时,写 0.00T 等于没写
   const a=Math.abs(v), d=a>=100?0:a>=10?1:2;
-  return v.toFixed(d)+({"%":"%","pp":"pp","x":"x","T":"T","k":"k"}[unit]||"");
+  return v.toFixed(d)+({"%":"%","pp":"pp","x":"x","T":"T","k":"k","亿":"亿"}[unit]||"");
 }
 function lrChart(series,unit,rec,refs,clip,H,win){
   const W=420,L=40,R=56,T=10,B=22; H=H||170;
