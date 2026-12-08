@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-08 15:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-08 15:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,257.29",
-    "chg": "+0.48%",
+    "value": "7,260.03",
+    "chg": "+0.52%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "26,671.0",
-    "chg": "+0.82%",
+    "value": "26,698.6",
+    "chg": "+0.92%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "DXY",
-    "value": "104.73",
+    "value": "104.72",
     "chg": "-0.03%",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,792.80",
-    "chg": "-0.18%",
+    "value": "3,789.10",
+    "chg": "-0.28%",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "82.03",
-    "chg": "+0.98%",
+    "value": "82.09",
+    "chg": "+1.06%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "BTC",
-    "value": "47,649",
-    "chg": "+0.53%",
+    "value": "47,705",
+    "chg": "+0.65%",
     "dir": "up",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "VIX",
-    "value": "21.89",
-    "chg": "-1.37",
+    "value": "21.46",
+    "chg": "-1.80",
     "dir": "down",
-    "note": "实时 15:00 ET"
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.99%",
-    "chg": "-1.1bp",
-    "dir": "down",
-    "note": "实时 15:00 ET"
+    "value": "5.00%",
+    "chg": "+0.0bp",
+    "dir": "flat",
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.36%",
-    "chg": "-0.8bp",
-    "dir": "down",
-    "note": "实时 15:00 ET"
+    "value": "5.37%",
+    "chg": "+0.1bp",
+    "dir": "up",
+    "note": "实时 15:30 ET"
   },
   {
     "label": "US 2Y",
@@ -86,7 +86,7 @@ export const markets = [
     "value": "100%",
     "chg": "一周前 100%",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-12-04"
+    "note": "ZQ 期货自算 · 2026-12-07"
   }
 ];
 
@@ -5023,8 +5023,8 @@ export const events = [
     "pricing": [
       {
         "name": "本次会议隐含变动",
-        "value": "+25bp",
-        "note": "ZQ 自算 · 2026-12-04"
+        "value": "+26bp",
+        "note": "ZQ 自算 · 2026-12-07"
       },
       {
         "name": "P(加息 25bp)",
