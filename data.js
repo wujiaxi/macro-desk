@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-08 00:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-08 09:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,222.54",
     "chg": "-1.02%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,454.2",
     "chg": "-1.64%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "DXY",
-    "value": "104.76",
-    "chg": "+0.03%",
+    "value": "104.82",
+    "chg": "+0.05%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,798.50",
-    "chg": "-0.31%",
+    "value": "3,790.30",
+    "chg": "-0.24%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "81.31",
-    "chg": "+0.15%",
+    "value": "82.40",
+    "chg": "+1.44%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "BTC",
-    "value": "47,262",
-    "chg": "-0.29%",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "47,619",
+    "chg": "+0.47%",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "VIX",
-    "value": "23.26",
-    "chg": "+1.61",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "22.58",
+    "chg": "-0.68",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 10Y",
     "value": "5.00%",
-    "chg": "-1.8bp",
+    "chg": "-0.4bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.37%",
-    "chg": "-1.2bp",
+    "value": "5.35%",
+    "chg": "-1.4bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 2Y",
@@ -84,7 +84,7 @@ export const markets = [
   {
     "label": "12月加息概率",
     "value": "100%",
-    "chg": "一周前 99%",
+    "chg": "一周前 100%",
     "dir": "flat",
     "note": "ZQ 期货自算 · 2026-12-04"
   }
@@ -1753,169 +1753,6 @@ export const events = [
       "move": "-1.91%",
       "note": "- 实际次日反应 -1.91%(基准收盘 895.08 → 877.98) - 隐含区间 ±6.4%(750.78 / 879.22) → 实际 落在区间内 - 卡片内插预期 +8.55% vs 实际 -1.91%,误差 -10.46% → 方向判错"
     }
-  },
-  {
-    "id": "fomc-2026-10-28",
-    "kind": "macro",
-    "title": "FOMC 议息决议",
-    "subtitle": "",
-    "org": "Federal Reserve",
-    "ticker": "",
-    "company": "",
-    "date": "2026-10-28T14:00:00-04:00",
-    "dateNote": "14:00 ET",
-    "dateConfirmed": true,
-    "importance": 3,
-    "tags": [
-      "FOMC"
-    ],
-    "thesis": "9 月的点阵已经把答案写完了一半:年内还剩恰好一次加息,10 月和 12 月只能有一次。所以这场会不是\"加不加\"的会,是\"现在加还是等 12 月加\"的会——真正的新信息不在利率,在发布会上主席会不会说\"一次还不够\"。",
-    "expectations": [
-      {
-        "name": "决议(bp,相对 3.75-4.00 区间)",
-        "consensus": "0.0bp",
-        "prior": "25bp",
-        "range": "-25.0bp ~ 25.0bp",
-        "note": "core · 权重 40%"
-      },
-      {
-        "name": "鹰派异议票数(要求更高区间者)",
-        "consensus": "1.0 票",
-        "prior": "",
-        "range": "0.0 票 ~ 3.0 票",
-        "note": "权重 15%"
-      }
-    ],
-    "pricing": [
-      {
-        "name": "期货已定价(bp)",
-        "value": "2.5",
-        "note": "2026-10-23"
-      },
-      {
-        "name": "SPX 事前 21 日 run-up",
-        "value": "-1.04%",
-        "note": "噪声带 ±0.75"
-      },
-      {
-        "name": "2Y 事前 21 日 run-up",
-        "value": "-6bp",
-        "note": "噪声带 ±5.0"
-      }
-    ],
-    "scenarios": [
-      {
-        "tag": "按兵+鹰",
-        "tone": "hawk",
-        "prob": "60%",
-        "trigger": "决议(bp,相对 3.75-4.00 区间) ≤ 0 且 (声明措辞 diff(vs 2026-09-16) 判为利空 或 发布会基调(第二段,14:30) 判为利空)",
-        "reaction": "2Y +1bp · 10Y +1bp · DXY +0.10% · SPX -0.20% · NDX -0.30%"
-      },
-      {
-        "tag": "行动+鹰",
-        "tone": "hawk",
-        "prob": "7%",
-        "trigger": "决议(bp,相对 3.75-4.00 区间) ≥ 25 且 (声明措辞 diff(vs 2026-09-16) 判为利空 或 发布会基调(第二段,14:30) 判为利空)",
-        "reaction": "2Y +16bp · 10Y +10bp · DXY +0.70% · SPX -1.30% · NDX -1.90%"
-      },
-      {
-        "tag": "按兵+鸽",
-        "tone": "dove",
-        "prob": "30%",
-        "trigger": "决议(bp,相对 3.75-4.00 区间) ≤ 0 且 声明措辞 diff(vs 2026-09-16) ≠ 'bear' 且 发布会基调(第二段,14:30) ≠ 'bear'",
-        "reaction": "2Y -11bp · 10Y -7bp · DXY -0.40% · SPX +0.90% · NDX +1.20%"
-      },
-      {
-        "tag": "行动+鸽",
-        "tone": "dove",
-        "prob": "3%",
-        "trigger": "决议(bp,相对 3.75-4.00 区间) ≥ 25 且 声明措辞 diff(vs 2026-09-16) ≠ 'bear' 且 发布会基调(第二段,14:30) ≠ 'bear'",
-        "reaction": "2Y +2bp · 10Y +0bp · DXY +0.00% · SPX +0.20% · NDX +0.20%"
-      }
-    ],
-    "watch": [
-      "声明措辞 diff(vs 2026-09-16) — 利好: 给通胀句加上改善类限定(如 has eased / has moved down),或删弱 Today's policy action will support a timelier return 这种主动认领语气,或把 This Committee will deliver price stability 降格 — 利空: 新增 further firming / additional increases may be appropriate 类前瞻指引;或把 Inflation remains elevated 升级为未改善;或删去把通胀归因于外生因素的措辞(供给冲击/地缘/关税)--在本加息周期里删掉外生归因等于货币政策认领通胀,判 bear,不许照上一轮降息周期模板判为利好(这个方向盲区已踩过一次)",
-      "发布会基调(第二段,14:30) — 利好: 主席表示他自设标准(underlying inflation moving to our objective, clearly 且 at sufficient speed)已被满足或接近满足;或明说 2026 年内不会再加;或首次给出结束加息的条件 — 利空: 主席表示 9 月点阵 4.1% 的年末中位是下限不是上限;或重申标准未被满足并把 12/09 描述成 live;或把商品/能源价格上行列为新的加息理由;或强调金融条件仍不具限制性",
-      "决议(bp) · 预期 0(维持 3.75–4.00) · 利好 -25 · 利空 +25",
-      "鹰派异议票数 · 预期 1 · 利好 0 · 利空 3",
-      "声明措辞 diff(vs 9/16) · 预期 定性 · 利好 见 给通胀句加上改善类限定(如 has eased / has moved down),或删弱 Today's policy action will support a timelier return 这种主动认领语气,或把 This Committee will deliver price stability 降格 · 利空 见 新增 further firming / additional increases may be appropriate 类前瞻指引;或把 Inflation remains elevated 升级为未改善;或**删去把通胀归因于外生因素的措辞(供给冲击/地缘/关税)--在本加息周期里删掉外生归因等于货币政策认领通胀,判 bear,不许照上一轮降息周期模板判为利好(这个方向盲区已踩过一次)**",
-      "[14:30] 发布会基调 · 预期 定性 · 利好 见 主席表示他自设标准(underlying inflation moving to our objective, clearly 且 at sufficient speed)已被满足或接近满足;或明说 2026 年内不会再加;或首次给出结束加息的条件 · 利空 见 主席表示 9 月点阵 4.1% 的年末中位是下限不是上限;或重申标准未被满足并把 12/09 描述成 live;或把商品/能源价格上行列为新的加息理由;或强调金融条件仍不具限制性",
-      "(无 SEP)点阵/实体经济栏 · 预期 本次不发 · 利好 — · 利空 —",
-      "资产负债表措辞 · 预期 无变化 · 利好 放缓/停止缩表 · 利空 加速"
-    ],
-    "actual": [
-      {
-        "name": "决议(bp,相对 3.75-4.00 区间)",
-        "actual": "0.0",
-        "consensus": "0.0",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      }
-    ],
-    "reaction": [
-      {
-        "asset": "S&P 500",
-        "d0": "+0.28%",
-        "d1": "-0.30%"
-      },
-      {
-        "asset": "纳斯达克100",
-        "d0": "+0.55%",
-        "d1": "-1.38%"
-      },
-      {
-        "asset": "US 2Y",
-        "d0": "-3bp",
-        "d1": "-6bp"
-      },
-      {
-        "asset": "US 10Y",
-        "d0": "+6bp",
-        "d1": "-7bp"
-      },
-      {
-        "asset": "DXY",
-        "d0": "-0.13%",
-        "d1": "-0.15%"
-      }
-    ],
-    "verdict": "_(待 10/28 事后填:主导为何赢 / 被压制为何没赢 / 我没列到的。现在写任何字都是预测冒充复盘。)_ 事前已知的三处缺口,落地后必须回头查: 1. 4/12 票无一手表态(Barr / Cook / Jefferson / Powell)。若真出现异议且异议者来自这四人,本卡的票委层等于完全没预测到 —— 那是档案的问题,不是运气。 2. ~~本卡不给期权隐含 move~~ → 10-24 已补:SPY 10/28 当日 σ 1.16% / QQQ 1.90%(10-23 收盘,§2)。落地后用这两个数对账实际波动,不许拿事后波动反推。 3. bar_priced as-of 2026-09-17 建卡时是 2026-09-16 收盘,距会议 42 天。10/28 当天必须用当日 fedfunds_path.py --block 重取一次再对账,否则是拿 6 周前的定价判今天的意外。10-24 已刷新到 10-23 收盘(+2.5bp / P=0.10);10/27 收盘后仍需再取一次。",
-    "history": [
-      {
-        "when": "2026-07-29",
-        "what": "FOMC 议息决议",
-        "outcome": "SPX -1.52% · 2Y -4bp"
-      },
-      {
-        "when": "2026-06-17",
-        "what": "FOMC 议息决议",
-        "outcome": "SPX -1.21% · 2Y +15bp"
-      },
-      {
-        "when": "2026-04-29",
-        "what": "FOMC 议息决议",
-        "outcome": "SPX -0.04% · 2Y +8bp"
-      }
-    ],
-    "links": [
-      {
-        "label": "FOMC 官方日历",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      },
-      {
-        "label": "官方日程",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      },
-      {
-        "label": "美联储 · fomcprojtabl20260916",
-        "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf"
-      },
-      {
-        "label": "美联储 · fomc",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
-      }
-    ]
   },
   {
     "id": "googl-fy26q3",
@@ -8646,6 +8483,57 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      }
+    ]
+  },
+  {
+    "id": "nfp-2027-04-rel2027-05-07",
+    "kind": "macro",
+    "title": "2027-04 非农就业报告",
+    "subtitle": "",
+    "org": "BLS",
+    "ticker": "",
+    "company": "",
+    "date": "2027-05-07T08:30:00-04:00",
+    "dateNote": "08:30 ET",
+    "dateConfirmed": true,
+    "importance": 3,
+    "tags": [
+      "NFP"
+    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "2026-12-04",
+        "what": "非农就业报告（2026-11）",
+        "outcome": "SPX -1.47%"
+      },
+      {
+        "when": "2026-11-06",
+        "what": "非农就业报告（2026-10）",
+        "outcome": "SPX +0.31% · 2Y +5bp"
+      },
+      {
+        "when": "2026-10-02",
+        "what": "非农就业报告（2026-09）",
+        "outcome": "SPX +0.73% · 2Y +5bp"
+      }
+    ],
+    "links": [
+      {
+        "label": "BLS Employment Situation",
+        "url": "https://www.bls.gov/ces/"
+      },
+      {
+        "label": "官方日程",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
       }
     ]
   }
