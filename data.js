@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-09 13:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-09 14:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,244.43",
-    "chg": "-0.17%",
+    "value": "7,219.73",
+    "chg": "-0.51%",
     "dir": "down",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "26,759.0",
-    "chg": "+0.24%",
-    "dir": "up",
-    "note": "实时 13:30 ET"
+    "value": "26,677.9",
+    "chg": "-0.06%",
+    "dir": "down",
+    "note": "实时 14:00 ET"
   },
   {
     "label": "DXY",
-    "value": "104.75",
-    "chg": "+0.01%",
+    "value": "104.77",
+    "chg": "+0.03%",
     "dir": "up",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,801.30",
-    "chg": "-0.13%",
-    "dir": "down",
-    "note": "实时 13:30 ET"
+    "value": "3,806.70",
+    "chg": "+0.02%",
+    "dir": "up",
+    "note": "实时 14:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "82.15",
-    "chg": "-0.39%",
+    "value": "82.21",
+    "chg": "-0.32%",
     "dir": "down",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "BTC",
-    "value": "50,784",
-    "chg": "+7.40%",
+    "value": "50,550",
+    "chg": "+6.91%",
     "dir": "up",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "VIX",
-    "value": "21.55",
-    "chg": "-0.28",
+    "value": "21.49",
+    "chg": "-0.34",
     "dir": "down",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.97%",
-    "chg": "-3.3bp",
+    "value": "4.98%",
+    "chg": "-2.5bp",
     "dir": "down",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.34%",
-    "chg": "-3.0bp",
+    "chg": "-2.5bp",
     "dir": "down",
-    "note": "实时 13:30 ET"
+    "note": "实时 14:00 ET"
   },
   {
     "label": "US 2Y",
@@ -82,11 +82,11 @@ export const markets = [
     "note": "as-of 2026-12-07 · 2s10s +22bp"
   },
   {
-    "label": "12月加息概率",
-    "value": "100%",
-    "chg": "一周前 100%",
+    "label": "1月加息概率",
+    "value": "67%",
+    "chg": "",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-12-07"
+    "note": "ZQ 期货自算 · 2026-12-07 ⚠️"
   }
 ];
 
@@ -5090,7 +5090,16 @@ export const events = [
       "(只读不设论点)SEP 2026 核心 PCE / 失业率 / 2028 点阵 · 预期 9 月:3.4 / 4.1 / 3.9 · 利好 — · 利空 —",
       "资产负债表措辞 · 预期 无变化 · 利好 — · 利空 加快缩表"
     ],
-    "actual": [],
+    "actual": [
+      {
+        "name": "决议(bp,相对 3.75-4.00 区间)",
+        "actual": "25.0",
+        "consensus": "25.0",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      }
+    ],
     "reaction": [],
     "verdict": "",
     "history": [
@@ -5118,6 +5127,14 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "美联储 · fomcprojtabl20260916",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf"
+      },
+      {
+        "label": "美联储 · fomc",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
       }
     ]
   },
