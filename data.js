@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-10 08:26 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-10 08:32 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,258.07",
     "chg": "+0.02%",
     "dir": "up",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,852.4",
     "chg": "+0.59%",
     "dir": "up",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "DXY",
-    "value": "104.90",
-    "chg": "+0.19%",
+    "value": "104.86",
+    "chg": "+0.15%",
     "dir": "up",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "黄金",
-    "value": "3,812.20",
-    "chg": "-0.17%",
-    "dir": "down",
-    "note": "实时 08:26 ET"
+    "value": "3,821.10",
+    "chg": "+0.06%",
+    "dir": "up",
+    "note": "实时 08:32 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "82.83",
-    "chg": "+0.89%",
+    "value": "82.99",
+    "chg": "+1.08%",
     "dir": "up",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "BTC",
-    "value": "48,437",
-    "chg": "-3.95%",
+    "value": "48,112",
+    "chg": "-4.59%",
     "dir": "down",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "VIX",
-    "value": "21.18",
-    "chg": "+0.47",
+    "value": "21.05",
+    "chg": "+0.34",
     "dir": "up",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.94%",
     "chg": "-6.7bp",
     "dir": "down",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.31%",
     "chg": "-5.5bp",
     "dir": "down",
-    "note": "实时 08:26 ET"
+    "note": "实时 08:32 ET"
   },
   {
     "label": "US 2Y",
@@ -5499,7 +5499,32 @@ export const events = [
       "supercore(派生,§2.2 公式,填三位) · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
       "核心同比(NSA) · 预期 2.9 · 利好 ≤2.7 · 利空 ≥3.1"
     ],
-    "actual": [],
+    "actual": [
+      {
+        "name": "核心 CPI 环比(%)",
+        "actual": "0.2",
+        "consensus": "0.2",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      },
+      {
+        "name": "headline CPI 环比(%)",
+        "actual": "-0.1",
+        "consensus": "-0.1",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      },
+      {
+        "name": "核心 CPI 同比 NSA(%)",
+        "actual": "2.9",
+        "consensus": "2.9",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      }
+    ],
     "reaction": [],
     "verdict": "",
     "history": [
@@ -5527,6 +5552,22 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      },
+      {
+        "label": "Cleveland Fed · inflation-nowcasting",
+        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+      },
+      {
+        "label": "BLS · cpi.nr0",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "label": "BLS · cpi.t01",
+        "url": "https://www.bls.gov/news.release/cpi.t01.htm"
+      },
+      {
+        "label": "tradingeconomics.com · core-inflation-rate-mom",
+        "url": "https://tradingeconomics.com/united-states/core-inflation-rate-mom"
       }
     ]
   },
