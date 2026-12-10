@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-10 10:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-10 10:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,224.55",
-    "chg": "-0.45%",
+    "value": "7,153.29",
+    "chg": "-1.44%",
     "dir": "down",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "26,884.7",
-    "chg": "+0.12%",
-    "dir": "up",
-    "note": "实时 10:00 ET"
+    "value": "26,467.8",
+    "chg": "-1.43%",
+    "dir": "down",
+    "note": "实时 10:30 ET"
   },
   {
     "label": "DXY",
-    "value": "105.30",
-    "chg": "+0.57%",
+    "value": "105.35",
+    "chg": "+0.62%",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,799.00",
-    "chg": "-0.52%",
+    "value": "3,775.00",
+    "chg": "-1.15%",
     "dir": "down",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "82.79",
-    "chg": "+0.84%",
+    "value": "82.31",
+    "chg": "+0.26%",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "BTC",
-    "value": "47,815",
-    "chg": "-5.18%",
+    "value": "47,561",
+    "chg": "-5.68%",
     "dir": "down",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "VIX",
-    "value": "20.42",
-    "chg": "-0.29",
-    "dir": "down",
-    "note": "实时 10:00 ET"
+    "value": "21.65",
+    "chg": "+0.94",
+    "dir": "up",
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.98%",
-    "chg": "+4.2bp",
+    "value": "4.95%",
+    "chg": "+1.4bp",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.34%",
-    "chg": "+2.4bp",
+    "value": "5.32%",
+    "chg": "+0.3bp",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 2Y",
