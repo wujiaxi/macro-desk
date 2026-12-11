@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-11 17:00 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-11 17:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,066.17",
     "chg": "+0.29%",
     "dir": "up",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,312.8",
     "chg": "+1.28%",
     "dir": "up",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "DXY",
-    "value": "105.50",
+    "value": "105.49",
     "chg": "-0.13%",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,752.90",
-    "chg": "+2.19%",
+    "value": "3,753.40",
+    "chg": "+2.20%",
     "dir": "up",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "76.93",
-    "chg": "-3.61%",
+    "value": "76.95",
+    "chg": "-3.58%",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "BTC",
-    "value": "46,697",
-    "chg": "-0.36%",
+    "value": "46,771",
+    "chg": "-0.20%",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "VIX",
     "value": "23.25",
     "chg": "-3.00",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.88%",
     "chg": "-4.6bp",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.27%",
     "chg": "-3.6bp",
     "dir": "down",
-    "note": "实时 17:00 ET"
+    "note": "实时 17:30 ET"
   },
   {
     "label": "US 2Y",
@@ -4875,7 +4875,7 @@ export const events = [
         "name": "FIG",
         "consensus": "不够格",
         "prior": "$8.3B",
-        "range": "自由流通 $4.9B · 流动性 18.65",
+        "range": "自由流通 $4.9B · 流动性 18.61",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
@@ -4888,15 +4888,15 @@ export const events = [
       {
         "name": "AMKR",
         "consensus": "不够格",
-        "prior": "$7.4B",
-        "range": "自由流通 $3.4B · 流动性 19.02",
+        "prior": "$7.6B",
+        "range": "自由流通 $3.5B · 流动性 18.62",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
         "name": "DUOL",
         "consensus": "不够格",
-        "prior": "$7.4B",
-        "range": "自由流通 $5.1B · 流动性 10.78",
+        "prior": "$7.8B",
+        "range": "自由流通 $5.4B · 流动性 10.19",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
@@ -5607,112 +5607,133 @@ export const events = [
     "expectations": [
       {
         "name": "MU · Micron Technology Inc",
-        "consensus": "3.43%",
-        "prior": "3.94%",
-        "range": "-0.51pp · 被动 -$2.3B ≈ 0.09 天成交",
-        "note": "价格 ±20% 扫描 -1.28 ~ -0.05pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AAPL · Apple Inc",
-        "consensus": "8.47%",
-        "prior": "8.86%",
-        "range": "-0.39pp · 被动 -$1.7B ≈ 0.12 天成交",
-        "note": "价格 ±20% 扫描 -1.55 ~ +2.34pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "MSFT · Microsoft Corp",
-        "consensus": "5.60%",
-        "prior": "5.83%",
-        "range": "-0.23pp · 被动 -$1.0B ≈ 0.08 天成交",
-        "note": "价格 ±20% 扫描 -1.00 ~ +1.57pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "NVDA · NVIDIA Corp",
-        "consensus": "5.17%",
-        "prior": "5.38%",
-        "range": "-0.21pp · 被动 -$0.9B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.92 ~ +1.45pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AMZN · Amazon.com Inc",
-        "consensus": "4.62%",
-        "prior": "4.79%",
-        "range": "-0.18pp · 被动 -$0.8B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.81 ~ +1.31pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "GOOGL · Alphabet Inc Class A",
-        "consensus": "2.73%",
-        "prior": "2.84%",
-        "range": "-0.10pp · 被动 -$0.5B ≈ 0.04 天成交",
-        "note": "价格 ±20% 扫描 -0.48 ~ +0.78pp · 方向不稳,不下结论"
+        "consensus": "3.48%",
+        "prior": "4.14%",
+        "range": "-0.66pp · 被动 -$3.0B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -1.35 ~ -0.41pp · 方向稳定"
       },
       {
         "name": "AMD · Advanced Micro Devices Inc",
-        "consensus": "3.22%",
-        "prior": "3.27%",
-        "range": "-0.04pp · 被动 -$0.2B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.64 ~ +0.14pp · 方向不稳,不下结论"
+        "consensus": "2.79%",
+        "prior": "3.33%",
+        "range": "-0.53pp · 被动 -$2.4B ≈ 0.14 天成交",
+        "note": "价格 ±20% 扫描 -0.86 ~ -0.33pp · 方向稳定"
       },
       {
         "name": "INTC · Intel Corp",
-        "consensus": "1.36%",
-        "prior": "1.38%",
-        "range": "-0.02pp · 被动 -$0.1B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.27 ~ +0.06pp · 方向不稳,不下结论"
+        "consensus": "1.17%",
+        "prior": "1.39%",
+        "range": "-0.22pp · 被动 -$1.0B ≈ 0.16 天成交",
+        "note": "价格 ±20% 扫描 -0.36 ~ -0.14pp · 方向稳定"
       },
       {
         "name": "AMAT · Applied Materials Inc",
-        "consensus": "1.14%",
-        "prior": "1.16%",
-        "range": "-0.01pp · 被动 -$0.1B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.23 ~ +0.05pp · 方向不稳,不下结论"
+        "consensus": "1.00%",
+        "prior": "1.19%",
+        "range": "-0.19pp · 被动 -$0.9B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.31 ~ -0.12pp · 方向稳定"
       },
       {
         "name": "MRVL · Marvell Technology Inc",
-        "consensus": "0.62%",
-        "prior": "0.62%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.12 ~ +0.03pp · 方向不稳,不下结论"
+        "consensus": "0.53%",
+        "prior": "0.63%",
+        "range": "-0.10pp · 被动 -$0.5B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -0.16 ~ -0.06pp · 方向稳定"
       },
       {
         "name": "ABNB · Airbnb Inc",
-        "consensus": "0.37%",
-        "prior": "0.38%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.03 天成交",
-        "note": "价格 ±20% 扫描 -0.07 ~ +0.02pp · 方向不稳,不下结论"
+        "consensus": "0.32%",
+        "prior": "0.39%",
+        "range": "-0.06pp · 被动 -$0.3B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.10 ~ -0.04pp · 方向不稳,不下结论"
       },
       {
         "name": "META · Meta Platforms Inc",
         "consensus": "3.58%",
-        "prior": "3.43%",
-        "range": "+0.15pp · 被动 +$0.7B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.42 ~ +1.05pp · 方向不稳,不下结论"
+        "prior": "3.59%",
+        "range": "-0.01pp · 被动 -$0.0B ≈ 0.00 天成交",
+        "note": "价格 ±20% 扫描 -0.72 ~ +0.69pp · 方向不稳,不下结论"
       },
       {
         "name": "TSLA · Tesla Inc",
-        "consensus": "3.43%",
-        "prior": "3.25%",
-        "range": "+0.18pp · 被动 +$0.8B ≈ 0.06 天成交",
-        "note": "价格 ±20% 扫描 -0.35 ~ +1.35pp · 方向不稳,不下结论"
+        "consensus": "3.58%",
+        "prior": "3.22%",
+        "range": "+0.36pp · 被动 +$1.6B ≈ 0.12 天成交",
+        "note": "价格 ±20% 扫描 -0.59 ~ +0.99pp · 方向不稳,不下结论"
+      },
+      {
+        "name": "SPCX · Space Exploration Technologies Corp",
+        "consensus": "3.58%",
+        "prior": "3.01%",
+        "range": "+0.57pp · 被动 +$2.5B ≈ 0.19 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOG · Alphabet Inc Class C",
+        "consensus": "3.16%",
+        "prior": "2.57%",
+        "range": "+0.59pp · 被动 +$2.6B ≈ 0.39 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOGL · Alphabet Inc Class A",
+        "consensus": "3.38%",
+        "prior": "2.77%",
+        "range": "+0.61pp · 被动 +$2.7B ≈ 0.26 天成交",
+        "note": "价格 ±20% 扫描 +0.26 ~ +0.97pp · 方向稳定"
       },
       {
         "name": "AVGO · Broadcom Inc",
-        "consensus": "3.84%",
-        "prior": "2.73%",
-        "range": "+1.11pp · 被动 +$4.9B ≈ 0.48 天成交",
-        "note": "价格 ±20% 扫描 +0.62 ~ +1.65pp · 方向稳定"
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.28 天成交",
+        "note": "价格 ±20% 扫描 +0.28 ~ +1.51pp · 方向稳定"
+      },
+      {
+        "name": "WMT · Walmart Inc",
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.96 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "AMZN · Amazon.com Inc",
+        "consensus": "5.83%",
+        "prior": "4.78%",
+        "range": "+1.05pp · 被动 +$4.7B ≈ 0.43 天成交",
+        "note": "价格 ±20% 扫描 +0.45 ~ +1.67pp · 方向稳定"
+      },
+      {
+        "name": "NVDA · NVIDIA Corp",
+        "consensus": "6.54%",
+        "prior": "5.40%",
+        "range": "+1.15pp · 被动 +$5.1B ≈ 0.10 天成交",
+        "note": "价格 ±20% 扫描 +0.47 ~ +1.84pp · 方向稳定"
+      },
+      {
+        "name": "MSFT · Microsoft Corp",
+        "consensus": "6.98%",
+        "prior": "5.74%",
+        "range": "+1.25pp · 被动 +$5.6B ≈ 0.42 天成交",
+        "note": "价格 ±20% 扫描 +0.52 ~ +1.99pp · 方向稳定"
+      },
+      {
+        "name": "AAPL · Apple Inc",
+        "consensus": "10.52%",
+        "prior": "8.68%",
+        "range": "+1.84pp · 被动 +$8.2B ≈ 0.56 天成交",
+        "note": "价格 ±20% 扫描 +0.75 ~ +2.96pp · 方向稳定"
       }
     ],
     "pricing": [
       {
         "name": "特别再平衡触线距离",
-        "value": "30.4% / 48%",
-        "note": ">4.5% 的公司合计;最大 8.9%(线 24%)"
+        "value": "29.9% / 48%",
+        "note": ">4.5% 的公司合计;最大 8.7%(线 24%)"
       },
       {
         "name": "跟踪资金(下限)",
-        "value": "$442B",
+        "value": "$446B",
         "note": "只算 QQQ + QQQM(QQQM 本轮取不到)"
       },
       {
@@ -5930,112 +5951,133 @@ export const events = [
     "expectations": [
       {
         "name": "MU · Micron Technology Inc",
-        "consensus": "3.43%",
-        "prior": "3.94%",
-        "range": "-0.51pp · 被动 -$2.3B ≈ 0.09 天成交",
-        "note": "价格 ±20% 扫描 -1.28 ~ -0.05pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AAPL · Apple Inc",
-        "consensus": "8.47%",
-        "prior": "8.86%",
-        "range": "-0.39pp · 被动 -$1.7B ≈ 0.12 天成交",
-        "note": "价格 ±20% 扫描 -1.55 ~ +2.34pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "MSFT · Microsoft Corp",
-        "consensus": "5.60%",
-        "prior": "5.83%",
-        "range": "-0.23pp · 被动 -$1.0B ≈ 0.08 天成交",
-        "note": "价格 ±20% 扫描 -1.00 ~ +1.57pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "NVDA · NVIDIA Corp",
-        "consensus": "5.17%",
-        "prior": "5.38%",
-        "range": "-0.21pp · 被动 -$0.9B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.92 ~ +1.45pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AMZN · Amazon.com Inc",
-        "consensus": "4.62%",
-        "prior": "4.79%",
-        "range": "-0.18pp · 被动 -$0.8B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.81 ~ +1.31pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "GOOGL · Alphabet Inc Class A",
-        "consensus": "2.73%",
-        "prior": "2.84%",
-        "range": "-0.10pp · 被动 -$0.5B ≈ 0.04 天成交",
-        "note": "价格 ±20% 扫描 -0.48 ~ +0.78pp · 方向不稳,不下结论"
+        "consensus": "3.48%",
+        "prior": "4.14%",
+        "range": "-0.66pp · 被动 -$3.0B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -1.35 ~ -0.41pp · 方向稳定"
       },
       {
         "name": "AMD · Advanced Micro Devices Inc",
-        "consensus": "3.22%",
-        "prior": "3.27%",
-        "range": "-0.04pp · 被动 -$0.2B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.64 ~ +0.14pp · 方向不稳,不下结论"
+        "consensus": "2.79%",
+        "prior": "3.33%",
+        "range": "-0.53pp · 被动 -$2.4B ≈ 0.14 天成交",
+        "note": "价格 ±20% 扫描 -0.86 ~ -0.33pp · 方向稳定"
       },
       {
         "name": "INTC · Intel Corp",
-        "consensus": "1.36%",
-        "prior": "1.38%",
-        "range": "-0.02pp · 被动 -$0.1B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.27 ~ +0.06pp · 方向不稳,不下结论"
+        "consensus": "1.17%",
+        "prior": "1.39%",
+        "range": "-0.22pp · 被动 -$1.0B ≈ 0.16 天成交",
+        "note": "价格 ±20% 扫描 -0.36 ~ -0.14pp · 方向稳定"
       },
       {
         "name": "AMAT · Applied Materials Inc",
-        "consensus": "1.14%",
-        "prior": "1.16%",
-        "range": "-0.01pp · 被动 -$0.1B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.23 ~ +0.05pp · 方向不稳,不下结论"
+        "consensus": "1.00%",
+        "prior": "1.19%",
+        "range": "-0.19pp · 被动 -$0.9B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.31 ~ -0.12pp · 方向稳定"
       },
       {
         "name": "MRVL · Marvell Technology Inc",
-        "consensus": "0.62%",
-        "prior": "0.62%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.12 ~ +0.03pp · 方向不稳,不下结论"
+        "consensus": "0.53%",
+        "prior": "0.63%",
+        "range": "-0.10pp · 被动 -$0.5B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -0.16 ~ -0.06pp · 方向稳定"
       },
       {
         "name": "ABNB · Airbnb Inc",
-        "consensus": "0.37%",
-        "prior": "0.38%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.03 天成交",
-        "note": "价格 ±20% 扫描 -0.07 ~ +0.02pp · 方向不稳,不下结论"
+        "consensus": "0.32%",
+        "prior": "0.39%",
+        "range": "-0.06pp · 被动 -$0.3B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.10 ~ -0.04pp · 方向不稳,不下结论"
       },
       {
         "name": "META · Meta Platforms Inc",
         "consensus": "3.58%",
-        "prior": "3.43%",
-        "range": "+0.15pp · 被动 +$0.7B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.42 ~ +1.05pp · 方向不稳,不下结论"
+        "prior": "3.59%",
+        "range": "-0.01pp · 被动 -$0.0B ≈ 0.00 天成交",
+        "note": "价格 ±20% 扫描 -0.72 ~ +0.69pp · 方向不稳,不下结论"
       },
       {
         "name": "TSLA · Tesla Inc",
-        "consensus": "3.43%",
-        "prior": "3.25%",
-        "range": "+0.18pp · 被动 +$0.8B ≈ 0.06 天成交",
-        "note": "价格 ±20% 扫描 -0.35 ~ +1.35pp · 方向不稳,不下结论"
+        "consensus": "3.58%",
+        "prior": "3.22%",
+        "range": "+0.36pp · 被动 +$1.6B ≈ 0.12 天成交",
+        "note": "价格 ±20% 扫描 -0.59 ~ +0.99pp · 方向不稳,不下结论"
+      },
+      {
+        "name": "SPCX · Space Exploration Technologies Corp",
+        "consensus": "3.58%",
+        "prior": "3.01%",
+        "range": "+0.57pp · 被动 +$2.5B ≈ 0.19 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOG · Alphabet Inc Class C",
+        "consensus": "3.16%",
+        "prior": "2.57%",
+        "range": "+0.59pp · 被动 +$2.6B ≈ 0.39 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOGL · Alphabet Inc Class A",
+        "consensus": "3.38%",
+        "prior": "2.77%",
+        "range": "+0.61pp · 被动 +$2.7B ≈ 0.26 天成交",
+        "note": "价格 ±20% 扫描 +0.26 ~ +0.97pp · 方向稳定"
       },
       {
         "name": "AVGO · Broadcom Inc",
-        "consensus": "3.84%",
-        "prior": "2.73%",
-        "range": "+1.11pp · 被动 +$4.9B ≈ 0.48 天成交",
-        "note": "价格 ±20% 扫描 +0.62 ~ +1.65pp · 方向稳定"
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.28 天成交",
+        "note": "价格 ±20% 扫描 +0.28 ~ +1.51pp · 方向稳定"
+      },
+      {
+        "name": "WMT · Walmart Inc",
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.96 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "AMZN · Amazon.com Inc",
+        "consensus": "5.83%",
+        "prior": "4.78%",
+        "range": "+1.05pp · 被动 +$4.7B ≈ 0.43 天成交",
+        "note": "价格 ±20% 扫描 +0.45 ~ +1.67pp · 方向稳定"
+      },
+      {
+        "name": "NVDA · NVIDIA Corp",
+        "consensus": "6.54%",
+        "prior": "5.40%",
+        "range": "+1.15pp · 被动 +$5.1B ≈ 0.10 天成交",
+        "note": "价格 ±20% 扫描 +0.47 ~ +1.84pp · 方向稳定"
+      },
+      {
+        "name": "MSFT · Microsoft Corp",
+        "consensus": "6.98%",
+        "prior": "5.74%",
+        "range": "+1.25pp · 被动 +$5.6B ≈ 0.42 天成交",
+        "note": "价格 ±20% 扫描 +0.52 ~ +1.99pp · 方向稳定"
+      },
+      {
+        "name": "AAPL · Apple Inc",
+        "consensus": "10.52%",
+        "prior": "8.68%",
+        "range": "+1.84pp · 被动 +$8.2B ≈ 0.56 天成交",
+        "note": "价格 ±20% 扫描 +0.75 ~ +2.96pp · 方向稳定"
       }
     ],
     "pricing": [
       {
         "name": "特别再平衡触线距离",
-        "value": "30.4% / 48%",
-        "note": ">4.5% 的公司合计;最大 8.9%(线 24%)"
+        "value": "29.9% / 48%",
+        "note": ">4.5% 的公司合计;最大 8.7%(线 24%)"
       },
       {
         "name": "跟踪资金(下限)",
-        "value": "$442B",
+        "value": "$446B",
         "note": "只算 QQQ + QQQM(QQQM 本轮取不到)"
       },
       {
@@ -6162,112 +6204,133 @@ export const events = [
     "expectations": [
       {
         "name": "MU · Micron Technology Inc",
-        "consensus": "3.43%",
-        "prior": "3.94%",
-        "range": "-0.51pp · 被动 -$2.3B ≈ 0.09 天成交",
-        "note": "价格 ±20% 扫描 -1.28 ~ -0.05pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AAPL · Apple Inc",
-        "consensus": "8.47%",
-        "prior": "8.86%",
-        "range": "-0.39pp · 被动 -$1.7B ≈ 0.12 天成交",
-        "note": "价格 ±20% 扫描 -1.55 ~ +2.34pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "MSFT · Microsoft Corp",
-        "consensus": "5.60%",
-        "prior": "5.83%",
-        "range": "-0.23pp · 被动 -$1.0B ≈ 0.08 天成交",
-        "note": "价格 ±20% 扫描 -1.00 ~ +1.57pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "NVDA · NVIDIA Corp",
-        "consensus": "5.17%",
-        "prior": "5.38%",
-        "range": "-0.21pp · 被动 -$0.9B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.92 ~ +1.45pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "AMZN · Amazon.com Inc",
-        "consensus": "4.62%",
-        "prior": "4.79%",
-        "range": "-0.18pp · 被动 -$0.8B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.81 ~ +1.31pp · 方向不稳,不下结论"
-      },
-      {
-        "name": "GOOGL · Alphabet Inc Class A",
-        "consensus": "2.73%",
-        "prior": "2.84%",
-        "range": "-0.10pp · 被动 -$0.5B ≈ 0.04 天成交",
-        "note": "价格 ±20% 扫描 -0.48 ~ +0.78pp · 方向不稳,不下结论"
+        "consensus": "3.48%",
+        "prior": "4.14%",
+        "range": "-0.66pp · 被动 -$3.0B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -1.35 ~ -0.41pp · 方向稳定"
       },
       {
         "name": "AMD · Advanced Micro Devices Inc",
-        "consensus": "3.22%",
-        "prior": "3.27%",
-        "range": "-0.04pp · 被动 -$0.2B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.64 ~ +0.14pp · 方向不稳,不下结论"
+        "consensus": "2.79%",
+        "prior": "3.33%",
+        "range": "-0.53pp · 被动 -$2.4B ≈ 0.14 天成交",
+        "note": "价格 ±20% 扫描 -0.86 ~ -0.33pp · 方向稳定"
       },
       {
         "name": "INTC · Intel Corp",
-        "consensus": "1.36%",
-        "prior": "1.38%",
-        "range": "-0.02pp · 被动 -$0.1B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.27 ~ +0.06pp · 方向不稳,不下结论"
+        "consensus": "1.17%",
+        "prior": "1.39%",
+        "range": "-0.22pp · 被动 -$1.0B ≈ 0.16 天成交",
+        "note": "价格 ±20% 扫描 -0.36 ~ -0.14pp · 方向稳定"
       },
       {
         "name": "AMAT · Applied Materials Inc",
-        "consensus": "1.14%",
-        "prior": "1.16%",
-        "range": "-0.01pp · 被动 -$0.1B ≈ 0.02 天成交",
-        "note": "价格 ±20% 扫描 -0.23 ~ +0.05pp · 方向不稳,不下结论"
+        "consensus": "1.00%",
+        "prior": "1.19%",
+        "range": "-0.19pp · 被动 -$0.9B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.31 ~ -0.12pp · 方向稳定"
       },
       {
         "name": "MRVL · Marvell Technology Inc",
-        "consensus": "0.62%",
-        "prior": "0.62%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.01 天成交",
-        "note": "价格 ±20% 扫描 -0.12 ~ +0.03pp · 方向不稳,不下结论"
+        "consensus": "0.53%",
+        "prior": "0.63%",
+        "range": "-0.10pp · 被动 -$0.5B ≈ 0.11 天成交",
+        "note": "价格 ±20% 扫描 -0.16 ~ -0.06pp · 方向稳定"
       },
       {
         "name": "ABNB · Airbnb Inc",
-        "consensus": "0.37%",
-        "prior": "0.38%",
-        "range": "-0.01pp · 被动 -$0.0B ≈ 0.03 天成交",
-        "note": "价格 ±20% 扫描 -0.07 ~ +0.02pp · 方向不稳,不下结论"
+        "consensus": "0.32%",
+        "prior": "0.39%",
+        "range": "-0.06pp · 被动 -$0.3B ≈ 0.32 天成交",
+        "note": "价格 ±20% 扫描 -0.10 ~ -0.04pp · 方向不稳,不下结论"
       },
       {
         "name": "META · Meta Platforms Inc",
         "consensus": "3.58%",
-        "prior": "3.43%",
-        "range": "+0.15pp · 被动 +$0.7B ≈ 0.07 天成交",
-        "note": "价格 ±20% 扫描 -0.42 ~ +1.05pp · 方向不稳,不下结论"
+        "prior": "3.59%",
+        "range": "-0.01pp · 被动 -$0.0B ≈ 0.00 天成交",
+        "note": "价格 ±20% 扫描 -0.72 ~ +0.69pp · 方向不稳,不下结论"
       },
       {
         "name": "TSLA · Tesla Inc",
-        "consensus": "3.43%",
-        "prior": "3.25%",
-        "range": "+0.18pp · 被动 +$0.8B ≈ 0.06 天成交",
-        "note": "价格 ±20% 扫描 -0.35 ~ +1.35pp · 方向不稳,不下结论"
+        "consensus": "3.58%",
+        "prior": "3.22%",
+        "range": "+0.36pp · 被动 +$1.6B ≈ 0.12 天成交",
+        "note": "价格 ±20% 扫描 -0.59 ~ +0.99pp · 方向不稳,不下结论"
+      },
+      {
+        "name": "SPCX · Space Exploration Technologies Corp",
+        "consensus": "3.58%",
+        "prior": "3.01%",
+        "range": "+0.57pp · 被动 +$2.5B ≈ 0.19 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOG · Alphabet Inc Class C",
+        "consensus": "3.16%",
+        "prior": "2.57%",
+        "range": "+0.59pp · 被动 +$2.6B ≈ 0.39 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "GOOGL · Alphabet Inc Class A",
+        "consensus": "3.38%",
+        "prior": "2.77%",
+        "range": "+0.61pp · 被动 +$2.7B ≈ 0.26 天成交",
+        "note": "价格 ±20% 扫描 +0.26 ~ +0.97pp · 方向稳定"
       },
       {
         "name": "AVGO · Broadcom Inc",
-        "consensus": "3.84%",
-        "prior": "2.73%",
-        "range": "+1.11pp · 被动 +$4.9B ≈ 0.48 天成交",
-        "note": "价格 ±20% 扫描 +0.62 ~ +1.65pp · 方向稳定"
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.28 天成交",
+        "note": "价格 ±20% 扫描 +0.28 ~ +1.51pp · 方向稳定"
+      },
+      {
+        "name": "WMT · Walmart Inc",
+        "consensus": "3.58%",
+        "prior": "2.93%",
+        "range": "+0.65pp · 被动 +$2.9B ≈ 0.96 天成交",
+        "note": "不在关注名单,未做扫描"
+      },
+      {
+        "name": "AMZN · Amazon.com Inc",
+        "consensus": "5.83%",
+        "prior": "4.78%",
+        "range": "+1.05pp · 被动 +$4.7B ≈ 0.43 天成交",
+        "note": "价格 ±20% 扫描 +0.45 ~ +1.67pp · 方向稳定"
+      },
+      {
+        "name": "NVDA · NVIDIA Corp",
+        "consensus": "6.54%",
+        "prior": "5.40%",
+        "range": "+1.15pp · 被动 +$5.1B ≈ 0.10 天成交",
+        "note": "价格 ±20% 扫描 +0.47 ~ +1.84pp · 方向稳定"
+      },
+      {
+        "name": "MSFT · Microsoft Corp",
+        "consensus": "6.98%",
+        "prior": "5.74%",
+        "range": "+1.25pp · 被动 +$5.6B ≈ 0.42 天成交",
+        "note": "价格 ±20% 扫描 +0.52 ~ +1.99pp · 方向稳定"
+      },
+      {
+        "name": "AAPL · Apple Inc",
+        "consensus": "10.52%",
+        "prior": "8.68%",
+        "range": "+1.84pp · 被动 +$8.2B ≈ 0.56 天成交",
+        "note": "价格 ±20% 扫描 +0.75 ~ +2.96pp · 方向稳定"
       }
     ],
     "pricing": [
       {
         "name": "特别再平衡触线距离",
-        "value": "30.4% / 48%",
-        "note": ">4.5% 的公司合计;最大 8.9%(线 24%)"
+        "value": "29.9% / 48%",
+        "note": ">4.5% 的公司合计;最大 8.7%(线 24%)"
       },
       {
         "name": "跟踪资金(下限)",
-        "value": "$442B",
+        "value": "$446B",
         "note": "只算 QQQ + QQQM(QQQM 本轮取不到)"
       },
       {
@@ -6340,17 +6403,17 @@ export const events = [
     "pricing": [
       {
         "name": "本季至今 · 标普 500 ETF(含息)",
-        "value": "-7.75%",
-        "note": "2026-09-30 → 2026-12-10 收盘"
+        "value": "-7.52%",
+        "note": "2026-09-30 → 2026-12-11 收盘"
       },
       {
         "name": "本季至今 · 美国综合债 ETF",
-        "value": "+2.73%",
-        "note": "2026-09-30 → 2026-12-10 收盘"
+        "value": "+2.83%",
+        "note": "2026-09-30 → 2026-12-11 收盘"
       },
       {
         "name": "60/40 组合股票超配",
-        "value": "-2.61pp",
+        "value": "-2.57pp",
         "note": "期初调回 60/40 的示意口径 → 偏「卖债买股」"
       }
     ],
@@ -7898,7 +7961,7 @@ export const events = [
         "name": "FIG",
         "consensus": "不够格",
         "prior": "$8.3B",
-        "range": "自由流通 $4.9B · 流动性 18.65",
+        "range": "自由流通 $4.9B · 流动性 18.61",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
@@ -7911,15 +7974,15 @@ export const events = [
       {
         "name": "AMKR",
         "consensus": "不够格",
-        "prior": "$7.4B",
-        "range": "自由流通 $3.4B · 流动性 19.02",
+        "prior": "$7.6B",
+        "range": "自由流通 $3.5B · 流动性 18.62",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
         "name": "DUOL",
         "consensus": "不够格",
-        "prior": "$7.4B",
-        "range": "自由流通 $5.1B · 流动性 10.78",
+        "prior": "$7.8B",
+        "range": "自由流通 $5.4B · 流动性 10.19",
         "note": "已核门槛不过:公司市值 ≥ $22.7B、自由流通市值 ≥ $11.35B"
       },
       {
@@ -8047,12 +8110,12 @@ export const events = [
     "pricing": [
       {
         "name": "特别再平衡触线距离",
-        "value": "30.4% / 48%",
-        "note": ">4.5% 的公司合计;最大 8.9%(线 24%)"
+        "value": "29.9% / 48%",
+        "note": ">4.5% 的公司合计;最大 8.7%(线 24%)"
       },
       {
         "name": "跟踪资金(下限)",
-        "value": "$442B",
+        "value": "$446B",
         "note": "只算 QQQ + QQQM(QQQM 本轮取不到)"
       },
       {
@@ -8269,12 +8332,12 @@ export const events = [
     "pricing": [
       {
         "name": "特别再平衡触线距离",
-        "value": "30.4% / 48%",
-        "note": ">4.5% 的公司合计;最大 8.9%(线 24%)"
+        "value": "29.9% / 48%",
+        "note": ">4.5% 的公司合计;最大 8.7%(线 24%)"
       },
       {
         "name": "跟踪资金(下限)",
-        "value": "$442B",
+        "value": "$446B",
         "note": "只算 QQQ + QQQM(QQQM 本轮取不到)"
       },
       {
