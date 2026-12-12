@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-12 00:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-12 03:22 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,066.17",
     "chg": "+0.29%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,312.8",
     "chg": "+1.28%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "DXY",
     "value": "105.51",
     "chg": "-0.12%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "黄金",
     "value": "3,743.70",
     "chg": "+1.94%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "WTI 原油",
     "value": "77.20",
     "chg": "-3.27%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "BTC",
-    "value": "47,565",
-    "chg": "+1.34%",
+    "value": "47,503",
+    "chg": "+1.21%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "VIX",
     "value": "23.25",
     "chg": "-3.00",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.88%",
     "chg": "-4.6bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.27%",
     "chg": "-3.6bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:22 ET"
   },
   {
     "label": "US 2Y",
@@ -5796,25 +5796,106 @@ export const events = [
     }
   },
   {
-    "id": "mu-catalyst-2026-12-17",
+    "id": "mu-fy27q1",
     "kind": "earnings",
     "ticker": "MU",
     "company": "MU",
-    "title": "MU 财报",
-    "subtitle": "FQ1-27 财报 + FQ2 指引(v4 裁决日)",
+    "title": "MU FY27Q1 财报",
+    "subtitle": "盘后",
     "org": "",
     "date": "2026-12-17T16:05:00-05:00",
-    "dateNote": "日期取自论点卡催化剂,未经公司确认",
-    "dateConfirmed": false,
+    "dateNote": "盘后 16:05 ET",
+    "dateConfirmed": true,
     "importance": 3,
     "tags": [
-      "催化剂"
+      "FY27Q1"
     ],
-    "thesis": "",
-    "expectations": [],
+    "thesis": "隐含波动:12-18 到期平值跨式 ±11.46%(raw,6 DTE);期限结构反解的财报单日跳空 ±7.88%(12-16 到期 ±7.21% 摊成 3 个普通日 ≈ 每日 ±4.16%,12-18 到期扣掉 4 个普通日后剩给反应日的部分);盈亏平衡 670.03 / 843.47 反应函数一句:近 8 季 beat 率 100%,却只涨 3/8 次、次日中位 -1.90%;surprise 与涨跌相关系数 0.275 —— EPS 不定价,beat 是入场费不是彩票,定价权在 FQ2-27 指引(EPS / 毛利率) 门槛配置(表 ⑦ 程序裁决):买方 bar 43.886(近 8 季校准)≥ 指引上沿 39.15(+12.1%)→ 市场已按「指引打满」定价,本季 EPS 没打满 39.15 即为实质 miss,即使高于卖方一致 38.288。这是「beat 却跌」概率最高的配置 位置:上次财报(9/30)后 MU -28.95%、SMH -29.88% 同幅 → 这波下跌是板块性的,不是 MU 自己的业绩兑现;本次财报开在「已从 52 周高回撤 39.7%、低于 SMA200 4.5%、但已从 11-20 低点 594.51 反弹 27%」的位置 动作(四选一):等财报后再定",
+    "expectations": [
+      {
+        "name": "公司指引中值",
+        "consensus": "38.15",
+        "prior": "",
+        "range": "vs 卖方一致 -0.4%",
+        "note": ""
+      },
+      {
+        "name": "公司指引上沿",
+        "consensus": "39.15",
+        "prior": "",
+        "range": "vs 卖方一致 +2.3%",
+        "note": ""
+      },
+      {
+        "name": "卖方一致",
+        "consensus": "38.288",
+        "prior": "",
+        "range": "vs 卖方一致 +0.0%",
+        "note": ""
+      },
+      {
+        "name": "买方 bar(历史 beat 分布校准)",
+        "consensus": "43.886",
+        "prior": "",
+        "range": "vs 卖方一致 +14.6%",
+        "note": "市场已按指引打满定价,未打满上沿即实质 miss"
+      },
+      {
+        "name": "卖方最高值",
+        "consensus": "40.2",
+        "prior": "",
+        "range": "vs 卖方一致 +5.0%",
+        "note": ""
+      },
+      {
+        "name": "FQ2-27 非GAAP EPS 指引中值",
+        "consensus": "43.0",
+        "prior": "",
+        "range": "利好 46.0 / 利空 40.0",
+        "note": "core · 权重 28%"
+      },
+      {
+        "name": "FQ2-27 收入指引中值(十亿美元)",
+        "consensus": "68.0",
+        "prior": "",
+        "range": "利好 72.0 / 利空 64.0",
+        "note": "权重 15%"
+      }
+    ],
     "pricing": [],
-    "scenarios": [],
-    "watch": [],
+    "scenarios": [
+      {
+        "tag": "超预期",
+        "tone": "dove",
+        "prob": "28%",
+        "trigger": "FQ2-27 EPS 指引 ≥ 46.0 且 毛利率指引 ≥ 88.5%; FQ1 收入 ≥ 65.5B",
+        "reaction": "+12.77% · ≈ 853"
+      },
+      {
+        "tag": "符合预期",
+        "tone": "base",
+        "prob": "37%",
+        "trigger": "FQ1 EPS 38.3-43.9(名义 beat 未到买方 bar), FQ2-27 EPS 指引 40-46、毛利率指引 86-88.5%",
+        "reaction": "-0.69% · ≈ 752"
+      },
+      {
+        "tag": "低于预期",
+        "tone": "hawk",
+        "prob": "35%",
+        "trigger": "允许 EPS 大幅 beat: FQ2-27 毛利率指引 < 86.0%, 或 EPS 指引 < 40.0, 或 FQ1 收入 < 62.0B",
+        "reaction": "-10.72% · ≈ 676"
+      }
+    ],
+    "watch": [
+      "FY2027 capex、供给纪律与长约定价的指引措辞 — 利好: 明确位元供给增速 ≤ 行业需求增速、或新增产能已被长约(SCA)锁定; 或量化说明 HBM4/HBM4E/新制程不受既有长约价格上限约束; 或重申 86.25% 毛利率是 FY27 的底并给出向上路径 — 利空: 首次用「涨价放缓 / 价格正常化 / 客户库存回补接近尾声」类表述解释 FQ2-27 指引; 或 FY27 净 capex 大幅上调而不配供给纪律措辞; 或回避 FY27 毛利率底的说法",
+      "FQ2-27 非GAAP EPS 指引中值(第一条) · 预期 43.00 · 利好 ≥ 46.00 · 利空 < 40.00",
+      "FQ2-27 非GAAP 毛利率指引 · 预期 87.0% · 利好 ≥ 88.5% · 利空 < 86.0%(破管理层自称的底 86.25%)",
+      "FQ2-27 收入指引中值 · 预期 68.0B · 利好 ≥ 72.0B · 利空 < 64.0B",
+      "FQ1-27 实际收入 · 预期 63,800(百万) · 利好 ≥ 65,500(超指引 +6.5%) · 利空 < 62,000(低于卖方一致 61,942 附近)",
+      "FQ1-27 实际非GAAP 毛利率 · 预期 86.8% · 利好 ≥ 87.8% · 利空 < 86.0%",
+      "Cloud Memory BU 收入(AI/HBM 直读) · 预期 18,000(百万) · 利好 ≥ 20,000 · 利空 < 16,300(环比持平,上季 16,283)",
+      "*(定性)* FY27 capex / 供给纪律 / 长约定价措辞 · 预期 见 FQ2-27 收入指引中值(十亿美元) · 利好 见 FQ2-27 收入指引中值(十亿美元) · 利空 见 FQ2-27 收入指引中值(十亿美元)"
+    ],
     "actual": [],
     "reaction": [],
     "verdict": "",
@@ -5835,11 +5916,56 @@ export const events = [
         "outcome": "次日 +10.21%（巨 beat >10%）"
       }
     ],
-    "links": [],
-    "consensus": {},
-    "segments": [],
-    "guidance": {},
-    "options": {},
+    "links": [
+      {
+        "label": "MU IR",
+        "url": "https://investors.micron.com/news-releases"
+      }
+    ],
+    "consensus": {
+      "eps": "$38.288",
+      "rev": "$61.94B",
+      "epsPrior": "",
+      "revPrior": "",
+      "revYoY": "",
+      "note": "买方 bar $43.886"
+    },
+    "segments": [
+      {
+        "name": "FQ2-27 非GAAP 毛利率指引",
+        "consensus": "87.0",
+        "prior": "利好 88.5 / 利空 86.0",
+        "note": "core · 权重 17%"
+      },
+      {
+        "name": "FQ1-27 实际收入(百万美元)",
+        "consensus": "63800.0",
+        "prior": "利好 65500.0 / 利空 62000.0",
+        "note": "权重 12%"
+      },
+      {
+        "name": "FQ1-27 实际非GAAP 毛利率",
+        "consensus": "86.8",
+        "prior": "利好 87.8 / 利空 86.0",
+        "note": "权重 10%"
+      },
+      {
+        "name": "Cloud Memory BU 收入(百万美元)",
+        "consensus": "18000.0",
+        "prior": "利好 20000.0 / 利空 16300.0",
+        "note": "权重 8%"
+      }
+    ],
+    "guidance": {
+      "company": "待公布",
+      "street": "下季 EPS 一致 $42.182",
+      "note": "比较期间 FY27Q2"
+    },
+    "options": {
+      "iv": "",
+      "impliedMove": "±7.88%",
+      "note": "盈亏平衡 $670.03 / $843.47"
+    },
     "valuation": [
       {
         "name": "基准收盘价",
