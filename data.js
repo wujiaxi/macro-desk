@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-13 03:20 ET · ⚠️ 27 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-13 03:21 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -48,7 +48,7 @@ export const markets = [
   },
   {
     "label": "BTC",
-    "value": "48,468",
+    "value": "48,469",
     "chg": "+1.81%",
     "dir": "up",
     "note": "实时 03:20 ET"
@@ -5429,14 +5429,140 @@ export const events = [
     "tags": [
       "CPI"
     ],
-    "thesis": "",
-    "expectations": [],
-    "pricing": [],
-    "scenarios": [],
-    "watch": [],
-    "actual": [],
-    "reaction": [],
-    "verdict": "",
+    "thesis": "这份通胀数据排在十二月议息决议的第二天早上,十二月那次加息已成定局,它能改的是明年一月和三月还加不加。能查到的预期栏写的是核心环比 0.2%,但真金白银的预测市场给「再印一个 0.3%」的概率将近一半 —— 真正的门槛正好压在 0.2 与 0.3 的四舍五入分界上,印哪一边都不算大意外;按概率加权之后,利率、美元、股指的落点都接近零,不值得押方向。会让市场真动起来的是两条尾巴:印 0.4 及以上(约一成),或印 0.1 及以下(约一成半)。另有两个会刷屏但不该当信号的数:汽油大跌会把总通胀环比拉成负数;去年停摆压低了基数,核心同比会从 2.6% 机械跳到 2.9% 上下。",
+    "expectations": [
+      {
+        "name": "核心 CPI 环比(%)",
+        "consensus": "0.2%",
+        "prior": "0.3%",
+        "range": "0.1% ~ 0.3%",
+        "note": "core · 权重 50%"
+      },
+      {
+        "name": "headline CPI 环比(%)",
+        "consensus": "-0.1%",
+        "prior": "",
+        "range": "-0.3% ~ 0.1%",
+        "note": "权重 10%"
+      },
+      {
+        "name": "shelter 环比(%)",
+        "consensus": "0.3%",
+        "prior": "",
+        "range": "0.2% ~ 0.4%",
+        "note": "权重 15%"
+      },
+      {
+        "name": "supercore 环比(核心服务 ex 住房,派生)(%)",
+        "consensus": "0.3%",
+        "prior": "",
+        "range": "0.2% ~ 0.4%",
+        "note": "权重 20%"
+      },
+      {
+        "name": "核心 CPI 同比 NSA(%)",
+        "consensus": "2.9%",
+        "prior": "",
+        "range": "2.7% ~ 3.1%",
+        "note": "权重 5%"
+      }
+    ],
+    "pricing": [
+      {
+        "name": "SPX 事前 21 日 run-up",
+        "value": "-5.09%",
+        "note": "噪声带 ±0.47"
+      },
+      {
+        "name": "2Y 事前 21 日 run-up",
+        "value": "+27bp",
+        "note": "噪声带 ±4.0"
+      }
+    ],
+    "scenarios": [
+      {
+        "tag": "偏热",
+        "tone": "hawk",
+        "prob": "48%",
+        "trigger": "核心 CPI 环比(%) ≥ 0.3",
+        "reaction": "2Y +7bp · 10Y +4bp · DXY +0.30% · SPX -0.70% · NDX -1.10%"
+      },
+      {
+        "tag": "符合预期",
+        "tone": "base",
+        "prob": "35%",
+        "trigger": "0.1 < 核心 CPI 环比(%) < 0.3",
+        "reaction": "2Y -4bp · 10Y -3bp · DXY -0.15% · SPX +0.50% · NDX +0.80%"
+      },
+      {
+        "tag": "偏冷",
+        "tone": "dove",
+        "prob": "17%",
+        "trigger": "核心 CPI 环比(%) ≤ 0.1",
+        "reaction": "2Y -12bp · 10Y -8bp · DXY -0.55% · SPX +1.20% · NDX +1.80%"
+      }
+    ],
+    "watch": [
+      "核心 CPI 环比(公布一位小数) · 预期 0.2 · 利好 ≤0.1 · 利空 ≥0.3",
+      "headline 环比 · 预期 -0.1 · 利好 ≤-0.3 · 利空 ≥0.1",
+      "shelter 环比 · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
+      "supercore(派生,§2.2 公式,填三位) · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
+      "核心同比(NSA) · 预期 2.9 · 利好 ≤2.7 · 利空 ≥3.1"
+    ],
+    "actual": [
+      {
+        "name": "核心 CPI 环比(%)",
+        "actual": "0.2",
+        "consensus": "0.2",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      },
+      {
+        "name": "headline CPI 环比(%)",
+        "actual": "-0.1",
+        "consensus": "-0.1",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      },
+      {
+        "name": "核心 CPI 同比 NSA(%)",
+        "actual": "2.9",
+        "consensus": "2.9",
+        "prior": "",
+        "surprise": "中性",
+        "dir": "flat"
+      }
+    ],
+    "reaction": [
+      {
+        "asset": "S&P 500",
+        "d0": "-2.91%",
+        "d1": "+0.28%"
+      },
+      {
+        "asset": "纳斯达克100",
+        "d0": "-3.25%",
+        "d1": "+1.28%"
+      },
+      {
+        "asset": "US 2Y",
+        "d0": "+0bp",
+        "d1": ""
+      },
+      {
+        "asset": "US 10Y",
+        "d0": "+1bp",
+        "d1": ""
+      },
+      {
+        "asset": "DXY",
+        "d0": "+0.97%",
+        "d1": "-0.15%"
+      }
+    ],
+    "verdict": "判定:11 月通胀数据完全符合预期,本身没有推动市场。当天股市大跌约 3%,主因是同日一条人工智能数据中心融资失败的消息,不是这份通胀报告。 凭哪几个数:核心通胀环比 0.2%,与预期一致;总通胀环比 -0.1%(汽油下跌);核心同比 2.9%,比 9 月的 2.6% 高,主要是去年停摆压低了比较基数,不代表通胀加速。发布当天收盘对前一天收盘:2 年期美债收益率 0 个基点、10 年期 +1 个基点,都在这类发布日的正常波动以内;美元指数 +0.98%、标普 500 -2.91%、纳指 100 -3.25%,三项都远超正常波动,方向也和「数据符合预期」该有的反应相反。 对市场什么意思:如果市场是在交易通胀,短端利率一定会动,但它一点没动。前一晚,英伟达支持的算力商 Nscale 宣布因融资没有落实,暂停为 Anthropic 建设的一个大型数据中心园区;当天英伟达跌到年内新低,算力租赁股和数据中心供应商大跌,标普 500 里九成多的成分股下跌,美元走强。这和 12 月 4 日非农那天的情况一样:这一阶段股市的单日涨跌,主要由市场对人工智能投资能不能融到钱的担心决定,宏观数据只在利率上看得出影响。对 1 月议息来说,这份数据没有改变什么:核心环比未取整约 0.245%,几乎正好落在市场事前押注的平均值上。 可信度边界:股市下跌主要归因于数据中心消息,依据是利率不动、美元上涨和行业涨跌的分布,没有做过定量拆分;消息发布的具体时间只有媒体转述。房租与「核心服务扣除住房」两项分项读数这次没有补录,无法判断服务通胀是否仍然偏黏。次日股市只收回一小部分(标普 +0.28%、纳指 +1.28%)。",
     "history": [
       {
         "when": "2026-11-10",
@@ -5462,6 +5588,22 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      },
+      {
+        "label": "Cleveland Fed · inflation-nowcasting",
+        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+      },
+      {
+        "label": "BLS · cpi.nr0",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "label": "BLS · cpi.t01",
+        "url": "https://www.bls.gov/news.release/cpi.t01.htm"
+      },
+      {
+        "label": "tradingeconomics.com · core-inflation-rate-mom",
+        "url": "https://tradingeconomics.com/united-states/core-inflation-rate-mom"
       }
     ]
   },
