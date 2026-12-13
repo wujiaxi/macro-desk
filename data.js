@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-13 00:30 ET · ⚠️ 24 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-13 03:20 ET · ⚠️ 27 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,066.17",
     "chg": "+0.29%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,312.8",
     "chg": "+1.28%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "DXY",
     "value": "105.49",
     "chg": "-0.13%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "黄金",
     "value": "3,743.70",
     "chg": "+1.94%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "WTI 原油",
     "value": "77.20",
     "chg": "-3.27%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "BTC",
-    "value": "48,423",
-    "chg": "+1.72%",
+    "value": "48,468",
+    "chg": "+1.81%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "VIX",
     "value": "23.25",
     "chg": "-3.00",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.88%",
     "chg": "-4.6bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.27%",
     "chg": "-3.6bp",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 03:20 ET"
   },
   {
     "label": "US 2Y",
@@ -5429,139 +5429,13 @@ export const events = [
     "tags": [
       "CPI"
     ],
-    "thesis": "这份通胀数据排在十二月议息决议的第二天早上,十二月那次加息已成定局,它能改的是明年一月和三月还加不加。能查到的预期栏写的是核心环比 0.2%,但真金白银的预测市场给「再印一个 0.3%」的概率将近一半 —— 真正的门槛正好压在 0.2 与 0.3 的四舍五入分界上,印哪一边都不算大意外;按概率加权之后,利率、美元、股指的落点都接近零,不值得押方向。会让市场真动起来的是两条尾巴:印 0.4 及以上(约一成),或印 0.1 及以下(约一成半)。另有两个会刷屏但不该当信号的数:汽油大跌会把总通胀环比拉成负数;去年停摆压低了基数,核心同比会从 2.6% 机械跳到 2.9% 上下。",
-    "expectations": [
-      {
-        "name": "核心 CPI 环比(%)",
-        "consensus": "0.2%",
-        "prior": "0.3%",
-        "range": "0.1% ~ 0.3%",
-        "note": "core · 权重 50%"
-      },
-      {
-        "name": "headline CPI 环比(%)",
-        "consensus": "-0.1%",
-        "prior": "",
-        "range": "-0.3% ~ 0.1%",
-        "note": "权重 10%"
-      },
-      {
-        "name": "shelter 环比(%)",
-        "consensus": "0.3%",
-        "prior": "",
-        "range": "0.2% ~ 0.4%",
-        "note": "权重 15%"
-      },
-      {
-        "name": "supercore 环比(核心服务 ex 住房,派生)(%)",
-        "consensus": "0.3%",
-        "prior": "",
-        "range": "0.2% ~ 0.4%",
-        "note": "权重 20%"
-      },
-      {
-        "name": "核心 CPI 同比 NSA(%)",
-        "consensus": "2.9%",
-        "prior": "",
-        "range": "2.7% ~ 3.1%",
-        "note": "权重 5%"
-      }
-    ],
-    "pricing": [
-      {
-        "name": "SPX 事前 21 日 run-up",
-        "value": "-5.09%",
-        "note": "噪声带 ±0.47"
-      },
-      {
-        "name": "2Y 事前 21 日 run-up",
-        "value": "+27bp",
-        "note": "噪声带 ±4.0"
-      }
-    ],
-    "scenarios": [
-      {
-        "tag": "偏热",
-        "tone": "hawk",
-        "prob": "48%",
-        "trigger": "核心 CPI 环比(%) ≥ 0.3",
-        "reaction": "2Y +7bp · 10Y +4bp · DXY +0.30% · SPX -0.70% · NDX -1.10%"
-      },
-      {
-        "tag": "符合预期",
-        "tone": "base",
-        "prob": "35%",
-        "trigger": "0.1 < 核心 CPI 环比(%) < 0.3",
-        "reaction": "2Y -4bp · 10Y -3bp · DXY -0.15% · SPX +0.50% · NDX +0.80%"
-      },
-      {
-        "tag": "偏冷",
-        "tone": "dove",
-        "prob": "17%",
-        "trigger": "核心 CPI 环比(%) ≤ 0.1",
-        "reaction": "2Y -12bp · 10Y -8bp · DXY -0.55% · SPX +1.20% · NDX +1.80%"
-      }
-    ],
-    "watch": [
-      "核心 CPI 环比(公布一位小数) · 预期 0.2 · 利好 ≤0.1 · 利空 ≥0.3",
-      "headline 环比 · 预期 -0.1 · 利好 ≤-0.3 · 利空 ≥0.1",
-      "shelter 环比 · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
-      "supercore(派生,§2.2 公式,填三位) · 预期 0.3 · 利好 ≤0.2 · 利空 ≥0.4",
-      "核心同比(NSA) · 预期 2.9 · 利好 ≤2.7 · 利空 ≥3.1"
-    ],
-    "actual": [
-      {
-        "name": "核心 CPI 环比(%)",
-        "actual": "0.2",
-        "consensus": "0.2",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      },
-      {
-        "name": "headline CPI 环比(%)",
-        "actual": "-0.1",
-        "consensus": "-0.1",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      },
-      {
-        "name": "核心 CPI 同比 NSA(%)",
-        "actual": "2.9",
-        "consensus": "2.9",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      }
-    ],
-    "reaction": [
-      {
-        "asset": "S&P 500",
-        "d0": "-2.91%",
-        "d1": "+0.28%"
-      },
-      {
-        "asset": "纳斯达克100",
-        "d0": "-3.25%",
-        "d1": "+1.28%"
-      },
-      {
-        "asset": "US 2Y",
-        "d0": "+0bp",
-        "d1": ""
-      },
-      {
-        "asset": "US 10Y",
-        "d0": "+1bp",
-        "d1": ""
-      },
-      {
-        "asset": "DXY",
-        "d0": "+0.97%",
-        "d1": "-0.15%"
-      }
-    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
     "verdict": "",
     "history": [
       {
@@ -5588,22 +5462,6 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-      },
-      {
-        "label": "Cleveland Fed · inflation-nowcasting",
-        "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-      },
-      {
-        "label": "BLS · cpi.nr0",
-        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
-      },
-      {
-        "label": "BLS · cpi.t01",
-        "url": "https://www.bls.gov/news.release/cpi.t01.htm"
-      },
-      {
-        "label": "tradingeconomics.com · core-inflation-rate-mom",
-        "url": "https://tradingeconomics.com/united-states/core-inflation-rate-mom"
       }
     ]
   },
@@ -8946,6 +8804,57 @@ export const events = [
       {
         "label": "官方日程",
         "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+      }
+    ]
+  },
+  {
+    "id": "cpi-2027-04-rel2027-05-12",
+    "kind": "macro",
+    "title": "2027-04 CPI",
+    "subtitle": "",
+    "org": "BLS",
+    "ticker": "",
+    "company": "",
+    "date": "2027-05-12T08:30:00-04:00",
+    "dateNote": "08:30 ET",
+    "dateConfirmed": true,
+    "importance": 3,
+    "tags": [
+      "CPI"
+    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "2026-12-10",
+        "what": "CPI（2026-11）",
+        "outcome": "SPX -2.91% · 2Y +0bp"
+      },
+      {
+        "when": "2026-11-10",
+        "what": "CPI（2026-10）",
+        "outcome": "SPX -0.38% · 2Y +17bp"
+      },
+      {
+        "when": "2026-10-14",
+        "what": "CPI（2026-09）",
+        "outcome": "SPX -1.11% · 2Y +3bp"
+      }
+    ],
+    "links": [
+      {
+        "label": "BLS CPI",
+        "url": "https://www.bls.gov/cpi/"
+      },
+      {
+        "label": "官方日程",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
       }
     ]
   }
