@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-15 10:29 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-15 10:30 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "6,964.57",
-    "chg": "-0.29%",
+    "value": "6,961.67",
+    "chg": "-0.33%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "25,999.3",
-    "chg": "+0.18%",
+    "value": "25,991.6",
+    "chg": "+0.15%",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "DXY",
     "value": "105.94",
     "chg": "-0.03%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,715.60",
-    "chg": "-0.25%",
+    "value": "3,714.30",
+    "chg": "-0.28%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "WTI 原油",
     "value": "76.44",
     "chg": "-1.72%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "BTC",
-    "value": "44,872",
-    "chg": "-1.79%",
+    "value": "44,833",
+    "chg": "-1.88%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "VIX",
-    "value": "25.33",
-    "chg": "+0.75",
+    "value": "25.43",
+    "chg": "+0.85",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.85%",
     "chg": "-0.8bp",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.25%",
-    "chg": "+0.4bp",
+    "value": "5.24%",
+    "chg": "+0.2bp",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 2Y",
