@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-16 00:30 ET · ⚠️ 25 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-16 09:00 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "6,893.46",
     "chg": "-1.30%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "25,728.5",
     "chg": "-0.86%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "DXY",
-    "value": "106.02",
-    "chg": "+0.02%",
+    "value": "106.26",
+    "chg": "+0.25%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,712.80",
-    "chg": "+0.10%",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "3,664.40",
+    "chg": "-1.21%",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "76.54",
-    "chg": "+0.00%",
-    "dir": "flat",
-    "note": "实时 00:30 ET"
+    "value": "78.12",
+    "chg": "+2.06%",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "BTC",
-    "value": "44,942",
-    "chg": "+1.59%",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "43,732",
+    "chg": "-1.14%",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "VIX",
-    "value": "25.40",
-    "chg": "+0.82",
-    "dir": "up",
-    "note": "实时 00:30 ET"
+    "value": "24.49",
+    "chg": "-0.89",
+    "dir": "down",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.84%",
-    "chg": "-2.0bp",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "4.87%",
+    "chg": "+3.4bp",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.24%",
-    "chg": "+0.1bp",
+    "value": "5.28%",
+    "chg": "+3.6bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 2Y",
@@ -84,7 +84,7 @@ export const markets = [
   {
     "label": "1月加息概率",
     "value": "84%",
-    "chg": "",
+    "chg": "一周前 67%",
     "dir": "flat",
     "note": "ZQ 期货自算 · 2026-12-14 ⚠️"
   }
@@ -8468,6 +8468,80 @@ export const events = [
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
       }
     ]
+  },
+  {
+    "id": "mu-earnings-2027-03-17",
+    "kind": "earnings",
+    "ticker": "MU",
+    "company": "MU",
+    "title": "MU 财报",
+    "subtitle": "盘后",
+    "org": "",
+    "date": "2027-03-17T16:05:00-04:00",
+    "dateNote": "盘后 · 日期按历史排期推算,公司未官宣",
+    "dateConfirmed": false,
+    "importance": 3,
+    "tags": [
+      "推算日期"
+    ],
+    "thesis": "",
+    "expectations": [],
+    "pricing": [],
+    "scenarios": [],
+    "watch": [],
+    "actual": [],
+    "reaction": [],
+    "verdict": "",
+    "history": [
+      {
+        "when": "2026-06-24",
+        "what": "EPS 意外 +21.4% · 实际 25.11 vs 预期 20.69",
+        "outcome": "次日 +15.74%（巨 beat >10%）"
+      },
+      {
+        "when": "2026-03-18",
+        "what": "EPS 意外 +33.2% · 实际 12.2 vs 预期 9.16",
+        "outcome": "次日 -3.78%（巨 beat >10%）"
+      },
+      {
+        "when": "2025-12-17",
+        "what": "EPS 意外 +20.6% · 实际 4.78 vs 预期 3.96",
+        "outcome": "次日 +10.21%（巨 beat >10%）"
+      }
+    ],
+    "links": [],
+    "consensus": {},
+    "segments": [],
+    "guidance": {},
+    "options": {},
+    "valuation": [
+      {
+        "name": "基准收盘价",
+        "value": "$1,097.39"
+      },
+      {
+        "name": "概率加权目标价",
+        "value": "$1,077.59"
+      },
+      {
+        "name": "压力调整底线",
+        "value": "$880.69"
+      },
+      {
+        "name": "安全边际",
+        "value": "-19.75%"
+      }
+    ],
+    "targets": {
+      "low": "$763",
+      "avg": "$1,078",
+      "high": "$1,471",
+      "n": "本站三情景加权 · 卖方一致 $1,545.00"
+    },
+    "afterHours": {
+      "move": "",
+      "note": ""
+    }
   },
   {
     "id": "rebal-index-trade-2027-03-19-spx",
