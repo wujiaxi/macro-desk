@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "6,922.56",
-    "chg": "+0.42%",
+    "value": "6,918.18",
+    "chg": "+0.35%",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "26,040.5",
-    "chg": "+1.21%",
+    "value": "26,019.7",
+    "chg": "+1.13%",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "DXY",
     "value": "106.41",
     "chg": "+0.39%",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,651.80",
-    "chg": "-1.55%",
+    "value": "3,650.50",
+    "chg": "-1.58%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "77.95",
-    "chg": "+1.84%",
+    "value": "77.93",
+    "chg": "+1.82%",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "BTC",
-    "value": "43,024",
-    "chg": "-2.74%",
+    "value": "43,014",
+    "chg": "-2.77%",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "VIX",
-    "value": "24.69",
-    "chg": "-0.69",
+    "value": "24.68",
+    "chg": "-0.70",
     "dir": "down",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.87%",
-    "chg": "+3.4bp",
+    "chg": "+3.2bp",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.29%",
-    "chg": "+4.5bp",
+    "chg": "+4.6bp",
     "dir": "up",
-    "note": "实时 10:29 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 2Y",
