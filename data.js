@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-17 16:00 ET · ⚠️ 22 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-17 16:05 ET · ⚠️ 22 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,196.86",
-    "chg": "+3.26%",
+    "value": "7,196.60",
+    "chg": "+3.25%",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "27,406.3",
     "chg": "+4.49%",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "DXY",
-    "value": "106.02",
+    "value": "106.01",
     "chg": "-0.44%",
     "dir": "down",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "黄金",
-    "value": "3,724.80",
+    "value": "3,724.70",
     "chg": "+0.80%",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "80.56",
-    "chg": "+0.80%",
+    "value": "80.66",
+    "chg": "+0.93%",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "BTC",
-    "value": "46,055",
-    "chg": "+4.72%",
+    "value": "46,129",
+    "chg": "+4.89%",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "VIX",
-    "value": "20.28",
-    "chg": "-3.47",
+    "value": "20.33",
+    "chg": "-3.42",
     "dir": "down",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.97%",
     "chg": "+7.6bp",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.36%",
     "chg": "+6.6bp",
     "dir": "up",
-    "note": "实时 16:00 ET"
+    "note": "实时 16:05 ET"
   },
   {
     "label": "US 2Y",
@@ -5777,6 +5777,10 @@ export const events = [
       {
         "label": "MU IR",
         "url": "https://investors.micron.com/news-releases"
+      },
+      {
+        "label": "触发本次对账的 SEC 备案",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=8-K&dateb=&owner=include&count=10"
       }
     ],
     "consensus": {
@@ -5814,9 +5818,9 @@ export const events = [
       }
     ],
     "guidance": {
-      "company": "待公布",
+      "company": "EPS ⏳ 待法说会",
       "street": "下季 EPS 一致 $42.182",
-      "note": "比较期间 FY27Q2"
+      "note": "vs 卖方一致 42.18（—）"
     },
     "options": {
       "iv": "",
