@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-16 18:30 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
+  "updated": "2026-12-16 19:00 ET · ⚠️ 23 条告警: 2026-11-06 结论层含内部代号 ['M-12', 'P1', 'P2',…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "6,974.08",
     "chg": "+1.17%",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "26,252.7",
     "chg": "+2.04%",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "DXY",
     "value": "106.59",
     "chg": "+0.55%",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,687.30",
-    "chg": "-0.59%",
+    "value": "3,680.60",
+    "chg": "-0.77%",
     "dir": "down",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "78.86",
-    "chg": "+3.03%",
+    "value": "78.82",
+    "chg": "+2.98%",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "BTC",
-    "value": "43,961",
-    "chg": "-0.62%",
-    "dir": "down",
-    "note": "实时 18:30 ET"
+    "value": "43,984",
+    "chg": "+0.53%",
+    "dir": "up",
+    "note": "实时 19:00 ET"
   },
   {
     "label": "VIX",
     "value": "23.77",
     "chg": "-1.61",
     "dir": "down",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.89%",
     "chg": "+5.6bp",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.30%",
     "chg": "+5.5bp",
     "dir": "up",
-    "note": "实时 18:30 ET"
+    "note": "实时 19:00 ET"
   },
   {
     "label": "US 2Y",
