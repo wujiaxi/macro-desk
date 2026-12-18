@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-18 12:30 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-18 13:00 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,312.79",
-    "chg": "+1.59%",
+    "value": "7,293.59",
+    "chg": "+1.33%",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "27,776.9",
-    "chg": "+1.33%",
+    "value": "27,714.4",
+    "chg": "+1.11%",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "DXY",
-    "value": "106.28",
-    "chg": "+0.30%",
+    "value": "106.31",
+    "chg": "+0.32%",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,664.20",
-    "chg": "-0.72%",
+    "value": "3,672.40",
+    "chg": "-0.50%",
     "dir": "down",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "80.85",
-    "chg": "+0.35%",
+    "value": "81.17",
+    "chg": "+0.74%",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "BTC",
-    "value": "45,293",
-    "chg": "+1.16%",
+    "value": "45,630",
+    "chg": "+1.92%",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "VIX",
-    "value": "17.91",
-    "chg": "-2.48",
+    "value": "18.18",
+    "chg": "-2.21",
     "dir": "down",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.98%",
-    "chg": "+1.2bp",
+    "chg": "+0.8bp",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
-    "chg": "+1.3bp",
+    "chg": "+1.1bp",
     "dir": "up",
-    "note": "实时 12:30 ET"
+    "note": "实时 13:00 ET"
   },
   {
     "label": "US 2Y",
