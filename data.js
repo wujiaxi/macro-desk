@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-18 00:30 ET · ⚠️ 22 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-18 09:00 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,196.60",
     "chg": "+3.25%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "27,406.3",
     "chg": "+4.49%",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "DXY",
-    "value": "105.95",
-    "chg": "-0.02%",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "106.27",
+    "chg": "+0.28%",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "黄金",
-    "value": "3,696.10",
-    "chg": "-0.02%",
+    "value": "3,657.40",
+    "chg": "-0.90%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "80.48",
-    "chg": "-0.24%",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "80.86",
+    "chg": "+0.36%",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "BTC",
-    "value": "44,467",
-    "chg": "-0.68%",
+    "value": "44,048",
+    "chg": "-1.61%",
     "dir": "down",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "VIX",
-    "value": "20.38",
-    "chg": "-3.37",
-    "dir": "down",
-    "note": "实时 00:30 ET"
+    "value": "20.72",
+    "chg": "+0.33",
+    "dir": "up",
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.97%",
-    "chg": "+7.6bp",
+    "value": "4.98%",
+    "chg": "+0.8bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.36%",
-    "chg": "+6.6bp",
+    "value": "5.38%",
+    "chg": "+1.1bp",
     "dir": "up",
-    "note": "实时 00:30 ET"
+    "note": "实时 09:00 ET"
   },
   {
     "label": "US 2Y",
@@ -3263,231 +3263,6 @@ export const events = [
       {
         "label": "continuumeconomics.com",
         "url": "https://continuumeconomics.com/a/c299b396/preview-due-november-10-us-october-cpi-a-more-moderate-month"
-      }
-    ]
-  },
-  {
-    "id": "conf-msft-ignite-2026-11-17",
-    "kind": "event",
-    "title": "Microsoft Ignite",
-    "subtitle": "企业 AI 商业化口径、Maia 自研芯片进度、Copilot 席位与定价",
-    "org": "MSFT",
-    "ticker": "MSFT",
-    "company": "",
-    "date": "2026-11-17T09:00:00-05:00",
-    "dateEnd": null,
-    "dateNote": "keynote 时间未公布,暂按开幕日 09:00 ET 显示 · 不进 SEC 备案,证据等级上限 B",
-    "dateConfirmed": true,
-    "importance": 3,
-    "tags": [
-      "product",
-      "NVDA",
-      "AVGO",
-      "MRVL"
-    ],
-    "thesis": "这场会对我意味着什么:这是 MSFT 第一次进承诺台账的会议,本场为基线场次,没有可比的历史会议记录,结论以观察为主。唯一事先写死的锚是 10-12 官博(Scott Guthrie 署名)里那句 \"Next month at Microsoft Ignite 2026 … we're looking forward to sharing more information\" —— 公司自己把 Maia 300 的下一次披露指向了这场会。所以这场会的信息量集中在一件事:Maia 300 讲到多细、点不点名伙伴。 主办方(MSFT):会前不动。现价 $530.61(2026-11-06 收盘,fetch_prices.py),MSFT 卡安全边际仍为负(压力调整底线 $474.88),卡上规则是「安全边际为负期间不加」。期权对 keynote 当天的隐含波动约 ±2.2%,低于 ATR% 2.99% —— 这场会没有被定价成事件,也不值得为它择时。⚠️ 另:11-04 收盘 $555.80 已越过 MSFT 卡减仓位 $551.15,11-06 回落到 $530.61。这不归本卡管,交 /thesis-tracker 核对触发器是否已经处理。",
-    "expectations": [
-      {
-        "name": "Maia 300 更多细节(上线时间、地区、规模)",
-        "consensus": "② 管理层别处预告:10-12 官博原话 \"Next month at Microsoft Ignite 2026 … we're looking forward to sharing more information\"",
-        "prior": "B",
-        "range": "",
-        "note": "已知会讲,不知道讲多细。规格(N2P、8 颗 HBM4、96 卡/167kW 机架)10-12 已公开 = 复述零信息量"
-      },
-      {
-        "name": "Maia 设计伙伴是否点名",
-        "consensus": "——",
-        "prior": "——",
-        "range": "",
-        "note": "⛔ 无法建立预期。官博未点名;Marvell 为既有伙伴、Broadcom 在谈的说法出自 The Information 报道(经二手转述,原文本轮未取得)。不给概率"
-      },
-      {
-        "name": "Agent 平台续作(Agent 365 / Foundry 进展、GA 时间表)",
-        "consensus": "① 上代节奏外推:Ignite 2025 的主线是 Agent 365(Frontier 早期访问)与 Azure AI Foundry 更名 Microsoft Foundry(Ignite 2025 Book of News)",
-        "prior": "B",
-        "range": "",
-        "note": "已知方向,属基本盘"
-      },
-      {
-        "name": "Copilot 付费席位数",
-        "consensus": "② 反向证据:公司 10-28 明说本季不更新",
-        "prior": "B",
-        "range": "",
-        "note": "⛔ 默认不会给。给了就是新增"
-      },
-      {
-        "name": "Copilot / Agent 定价变动",
-        "consensus": "② 已知 Copilot Business $18 促销价 2026-12-31 到期(转引自 MSFT 深度研报 §催化剂)",
-        "prior": "B(二手转引)",
-        "range": "",
-        "note": "已知到期日,不知道到期后怎么定价"
-      },
-      {
-        "name": "capex / Azure 增速数字",
-        "consensus": "——",
-        "prior": "——",
-        "range": "",
-        "note": "⛔ 无法建立预期。Ignite 不是财务场合,不许假设会给"
-      }
-    ],
-    "pricing": [],
-    "scenarios": [
-      {
-        "tag": "超预期",
-        "tone": "dove",
-        "prob": "25%",
-        "trigger": "Maia 300 给出 2027 具体部署规模,或首次披露 Copilot 付费席位",
-        "reaction": "MSFT 小幅偏多,量级在隐含波动 ±2.2% 之内;NVDA 份额叙事偏空;被点名的 ASIC 伙伴明显波动"
-      },
-      {
-        "tag": "符合预期",
-        "tone": "base",
-        "prob": "55%",
-        "trigger": "Agent/Foundry/Copilot 产品迭代为主,Maia 重申 2027 节奏、不给新数字、不点名伙伴",
-        "reaction": "主办方无显著反应;传导标的当天走势由 NVDA 盘后财报决定"
-      },
-      {
-        "tag": "低于预期",
-        "tone": "hawk",
-        "prob": "20%",
-        "trigger": "Maia 在 keynote 主线缺席或语焉不详,或 GW 口径换单位且不回连",
-        "reaction": "MSFT 小幅偏空;NVDA 份额担忧缓和;MRVL 的 Maia 期权价值继续打折"
-      }
-    ],
-    "watch": [
-      "Maia 300 有没有新信息 · 预期 重申 2027,补少量部署细节 · 利好 给出 GW / 机架 / 地区 / 首批上线时间 · 利空 keynote 不提,只在分论坛或博客一笔带过",
-      "Maia 伙伴有没有被一手点名 · 预期 不点名 · 利好 点名(对 MRVL 看点名谁) · 利空 ——",
-      "「multi-gigawatt starting 2027」口径 · 预期 原样重申 · 利好 给出具体 GW 数 · 利空 换成芯片数 / 机架数且不回连 GW,或时间改成「2027 年起逐步」之类更模糊的说法",
-      "Copilot 付费席位 · 预期 不给 · 利好 给绝对数 · 利空 继续不给(中性,符合预期)",
-      "Agent 365 / Foundry GA 与定价 · 预期 宣布若干 GA · 利好 GA + 明确的按 Agent 计价 · 利空 只给愿景、不给 GA 时间",
-      "11-17 13:00–16:00 美东的分时 · 预期 波幅 < ±2.2% · 利好 —— · 利空 ——"
-    ],
-    "actual": [
-      {
-        "name": "Maia 300 在 Ignite 补充披露(官博预告「Ignite 分享更多」)",
-        "actual": "keynote 里 Maia 300 只有一句话,只复述了 10-12 官博的 40% 能效对比(10-12 写 per megawatt,keynote 写 per watt,两者是同一个比值,不是口径变化);没有部署规模、地区、上线时间,连 2027 都没有重申。Book of News 全文 0 次提到 Maia。官博预告的「Ignite 分享更多」没有兑现。按字面 bear_if 要求「keynote 不提」,这里提了一句;但 expect 的两个条件(重申 2027、补部署细节)都没出现,实际落在 expect 之下,按 bear 裁 -1(判断,见 §13)",
-        "consensus": "重申 2027 开始生产部署,补少量部署细节,不给具体 GW 或芯片数",
-        "prior": "",
-        "surprise": "利空",
-        "dir": "down"
-      },
-      {
-        "name": "multi-gigawatt starting 2027 口径是否原样重申",
-        "actual": "multi-gigawatt / 2027 部署口径在本场完全没有出现,也没有换成芯片数或机架数。只在本场范围内判静默删除;台账承诺 2027-12-31 才到期,本场不核销,理由见 §11",
-        "consensus": "重申,口径不变",
-        "prior": "",
-        "surprise": "利空",
-        "dir": "down"
-      },
-      {
-        "name": "Maia 300 设计伙伴是否被管理层一手点名",
-        "actual": "keynote、Book of News、Azure 博客都没有点名 Maia 设计伙伴,Marvell、Broadcom 均 0 次出现。与 10-12 官博一样不点名",
-        "consensus": "不点名",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      },
-      {
-        "name": "Copilot / Agent 变现数字",
-        "actual": "没有 Copilot 付费席位数。新出现的数字:Nadella 称 Agent 365 里已有 5,000 万以上个 agent(数的是 agent,不是付费);Agent 365 已有独立许可证(Book of News 写 insights for non-Microsoft services require an Agent 365 license),不再是 bear_if 说的仅早期访问;新增 Agent 365 Cost Management(预览)与 Business Analytics(Frontier 计划),把 Copilot Cowork / Code / Autopilot / Work IQ API 列为按用量计费的服务;Copilot Code 12 月 GA。没有按 agent 的明确定价,未达 bull_if",
-        "consensus": "不披露 Copilot 付费席位绝对数,只宣布 Agent 365 / Foundry 产品 GA",
-        "prior": "",
-        "surprise": "中性",
-        "dir": "flat"
-      }
-    ],
-    "reaction": [
-      {
-        "asset": "MSFT",
-        "d0": "-2.27%",
-        "d1": "+0.40%"
-      },
-      {
-        "asset": "NVDA",
-        "d0": "-0.44%",
-        "d1": "-2.89%"
-      },
-      {
-        "asset": "AVGO",
-        "d0": "+2.46%",
-        "d1": "+3.64%"
-      },
-      {
-        "asset": "QQQ",
-        "d0": "-0.73%",
-        "d1": "+0.39%"
-      }
-    ],
-    "verdict": "判定:这场会对微软股价基本是中性;我事先押注的「Maia 自研芯片会讲更多」完全落空,所以对芯片链的传导是零。 微软把整场会用在软件上:Copilot 被定位成「工作的操作系统」,Office 全部装进 Copilot,和 Salesforce 合作,推出自研模型并开放模型权重授权,AI 收费在从「按人头」转向「按用量」。自研 AI 芯片 Maia 300 只出现了一句话。 凭哪几个数: ① Maia 300 在 keynote 里只有一句「能效比领先 GPU 系统高 40%」,和 10 月 12 日官博说法相同;当日官方新闻汇编(Book of News)里 Maia 一次都没出现,10 月说的「2027 年起扩展到数个吉瓦(GW)」也完全没提。② 微软当天跌 2.27%,但全部跌在 keynote 开始之前,同一天软件板块 ETF(IGV)跌 3.29%;keynote 那 3 个小时里微软反而涨了 1.06%,纳指 100 ETF 涨 0.45%。③ CEO 纳德拉说 Agent 365 里已经有 5,000 万以上个 AI 代理,但这数的是代理的个数,不是付费数;Copilot 付费人数仍然没有公布。④ 自研 Arm 服务器 CPU(Cobalt 200)正式开卖,微软说它「2027 年起会占新增 Azure 计算容量的显著份额」。 对市场什么意思: 想靠这场会判断 Marvell 或博通有没有拿到 Maia 订单的人,什么也没拿到,这个问题还是悬着。真正出乎意料的是 Cobalt 200 那句话:它说的是微软自己的 CPU 会抢走一部分新增服务器份额,对 AMD 和英特尔的服务器 CPU 是一个小的负面信号。不过「显著份额」没有给数字,量级判断不了。 可信度边界: 全部来自微软官方博客和 Book of News(公司材料,不进 SEC 备案)。keynote 讲稿是官方编辑版,不是逐字稿;分论坛没有核。软件板块当天为什么大跌,我没有查到可信原因。",
-    "history": [],
-    "links": [
-      {
-        "label": "官方页面",
-        "url": "https://www.moscone.com/events/microsoft-ignite-2026"
-      },
-      {
-        "label": "ignite.microsoft.com · home",
-        "url": "https://ignite.microsoft.com/en-US/home"
-      },
-      {
-        "label": "blogs.microsoft.com",
-        "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/"
-      },
-      {
-        "label": "news.microsoft.com · ignite-2025-book-of-news",
-        "url": "https://news.microsoft.com/ignite-2025-book-of-news/"
-      },
-      {
-        "label": "trefis.com · 2026-11-03",
-        "url": "https://www.trefis.com/stock/mrvl/articles/622181/what-just-happened-to-marvell-stock-2/2026-11-03"
-      },
-      {
-        "label": "nvidianews.nvidia.com",
-        "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873"
-      }
-    ],
-    "agenda": [
-      {
-        "when": "11-16(一) 13:00–17:00 PT",
-        "what": "Pre-day sessions & labs(选修)"
-      },
-      {
-        "when": "11-17(二) 10:00–12:00 PT = 13:00–15:00 美东",
-        "what": "Opening keynote —— 官方页写 \"Satya Nadella’s opening keynote\",地点 Chase Center"
-      },
-      {
-        "when": "11-17(二) 18:15–19:30 PT",
-        "what": "Partner keynote"
-      },
-      {
-        "when": "11-17(二) 17:00 美东(14:00 PT)",
-        "what": "⚠️ 非 Ignite 环节:NVDA FQ3 FY27 财报电话会(NVIDIA IR 公告)"
-      },
-      {
-        "when": "11-18~20",
-        "what": "分论坛、动手实验、认证"
-      }
-    ],
-    "readThrough": [
-      {
-        "name": "MRVL",
-        "value": "[core] Maia 300 更多细节(上线时间、地区、规模) 定制硅 socket 守得住(证伪信号原文:「Maia 300 确认非 Marvell」) · 双向,本卡最实的一条 · 微软管理层一手点名 Maia 300 设计伙伴。点名 Marvell → Maia 300 更多细节(上线时间、地区、规模) 加强;点名他家或说「in-house + 他家」 → 触发 MRVL 卡的写死证伪信号。媒体解读、分析师转述都不算。不点名 = 维持悬空(大概率)"
-      },
-      {
-        "name": "AVGO",
-        "value": "Maia 300 更多细节(上线时间、地区、规模) AI XPU 放量 · 条件性偏多 · 仅当一手确认 Broadcom 参与 Maia(当前只有 The Information 的「在谈」报道,二手)。不点名 = 零信息量"
-      },
-      {
-        "name": "NVDA",
-        "value": "Maia 设计伙伴是否点名 份额 · 偏空但量级小 · 若给出 Maia 2027 部署的具体 GW / 芯片数,并重申「primary inference system」→ 微软推理侧对 GPU 的替代进一步坐实。只复述 10-12 的口径 = 零信息量。⚠️ NVDA 当天盘后有财报,会后 NVDA 的价格反应不许用来裁决本条"
-      },
-      {
-        "name": "TSM",
-        "value": "Maia 300 更多细节(上线时间、地区、规模) 先进制程 · 中性偏多 · Maia 300 用 N2P 已于 10-12 公开 = 复述。不论 GPU 还是 Maia,用的都是台积电产能(量不变,客户换人)"
-      },
-      {
-        "name": "MSFT(主办方)",
-        "value": "Maia 设计伙伴是否点名 capex→FCF 是时序问题 · Copilot / Agent 定价变动 OpenAI 集中度 · 受影响最小 · Maia 成本优势要到 2027 才进利润表;Copilot 席位若意外披露才动 Maia 300 更多细节(上线时间、地区、规模) 之外的叙事。主办方是这张表里最不该动的"
       }
     ]
   },
