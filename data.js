@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-18 13:00 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-18 13:30 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,66 +13,66 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,293.59",
-    "chg": "+1.33%",
+    "value": "7,295.64",
+    "chg": "+1.36%",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "27,714.4",
-    "chg": "+1.11%",
+    "value": "27,756.6",
+    "chg": "+1.26%",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "DXY",
-    "value": "106.31",
-    "chg": "+0.32%",
+    "value": "106.28",
+    "chg": "+0.29%",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,672.40",
-    "chg": "-0.50%",
+    "value": "3,675.50",
+    "chg": "-0.41%",
     "dir": "down",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "81.17",
-    "chg": "+0.74%",
+    "value": "81.10",
+    "chg": "+0.66%",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "BTC",
-    "value": "45,630",
-    "chg": "+1.92%",
+    "value": "45,834",
+    "chg": "+2.37%",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "VIX",
-    "value": "18.18",
-    "chg": "-2.21",
+    "value": "18.15",
+    "chg": "-2.24",
     "dir": "down",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.98%",
     "chg": "+0.8bp",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "US 30Y",
-    "value": "5.38%",
-    "chg": "+1.1bp",
+    "value": "5.37%",
+    "chg": "+1.0bp",
     "dir": "up",
-    "note": "实时 13:00 ET"
+    "note": "实时 13:30 ET"
   },
   {
     "label": "US 2Y",
@@ -787,26 +787,26 @@ export const events = [
     "valuation": [
       {
         "name": "基准收盘价",
-        "value": "$1,097.39"
+        "value": "$859.81"
       },
       {
         "name": "概率加权目标价",
-        "value": "$1,077.59"
+        "value": "$934.08"
       },
       {
         "name": "压力调整底线",
-        "value": "$880.69"
+        "value": "$788.63"
       },
       {
         "name": "安全边际",
-        "value": "-19.75%"
+        "value": "-8.28%"
       }
     ],
     "targets": {
-      "low": "$763",
-      "avg": "$1,078",
-      "high": "$1,471",
-      "n": "本站三情景加权 · 卖方一致 $1,545.00"
+      "low": "$657",
+      "avg": "$934",
+      "high": "$1,284",
+      "n": "本站三情景加权 · 卖方一致 $1,200.00"
     },
     "afterHours": {
       "move": "-3.26%",
@@ -4969,7 +4969,7 @@ export const events = [
     "valuation": [
       {
         "name": "基准收盘价",
-        "value": "$350.80"
+        "value": "$389.05"
       },
       {
         "name": "概率加权目标价",
@@ -4977,18 +4977,18 @@ export const events = [
       },
       {
         "name": "压力调整底线",
-        "value": "$296.39"
+        "value": "$297.61"
       },
       {
         "name": "安全边际",
-        "value": "-15.51%"
+        "value": "-23.50%"
       }
     ],
     "targets": {
       "low": "$251",
       "avg": "$381",
       "high": "$487",
-      "n": "本站三情景加权 · 卖方一致 $503.98"
+      "n": "本站三情景加权 · 卖方一致 $502.07"
     },
     "afterHours": {
       "move": "+1.99%",
@@ -5605,26 +5605,26 @@ export const events = [
     "valuation": [
       {
         "name": "基准收盘价",
-        "value": "$1,097.39"
+        "value": "$859.81"
       },
       {
         "name": "概率加权目标价",
-        "value": "$1,077.59"
+        "value": "$934.08"
       },
       {
         "name": "压力调整底线",
-        "value": "$880.69"
+        "value": "$788.63"
       },
       {
         "name": "安全边际",
-        "value": "-19.75%"
+        "value": "-8.28%"
       }
     ],
     "targets": {
-      "low": "$763",
-      "avg": "$1,078",
-      "high": "$1,471",
-      "n": "本站三情景加权 · 卖方一致 $1,545.00"
+      "low": "$657",
+      "avg": "$934",
+      "high": "$1,284",
+      "n": "本站三情景加权 · 卖方一致 $1,200.00"
     },
     "afterHours": {
       "move": "-10.11%",
@@ -7596,7 +7596,7 @@ export const events = [
     "ticker": "AVGO",
     "company": "AVGO",
     "title": "AVGO 财报",
-    "subtitle": "FQ1 FY27 财报(日期为公司投资者关系在 12/0",
+    "subtitle": "FQ1 FY27 财报(日期为公司投资者关系在 12/09 电话会上给的口径)",
     "org": "",
     "date": "2027-03-03T16:05:00-05:00",
     "dateNote": "日期取自论点卡催化剂,未经公司确认",
@@ -7638,7 +7638,7 @@ export const events = [
     "valuation": [
       {
         "name": "基准收盘价",
-        "value": "$350.80"
+        "value": "$389.05"
       },
       {
         "name": "概率加权目标价",
@@ -7646,18 +7646,18 @@ export const events = [
       },
       {
         "name": "压力调整底线",
-        "value": "$296.39"
+        "value": "$297.61"
       },
       {
         "name": "安全边际",
-        "value": "-15.51%"
+        "value": "-23.50%"
       }
     ],
     "targets": {
       "low": "$251",
       "avg": "$381",
       "high": "$487",
-      "n": "本站三情景加权 · 卖方一致 $503.98"
+      "n": "本站三情景加权 · 卖方一致 $502.07"
     },
     "afterHours": {
       "move": "",
@@ -8102,26 +8102,26 @@ export const events = [
     "valuation": [
       {
         "name": "基准收盘价",
-        "value": "$1,097.39"
+        "value": "$859.81"
       },
       {
         "name": "概率加权目标价",
-        "value": "$1,077.59"
+        "value": "$934.08"
       },
       {
         "name": "压力调整底线",
-        "value": "$880.69"
+        "value": "$788.63"
       },
       {
         "name": "安全边际",
-        "value": "-19.75%"
+        "value": "-8.28%"
       }
     ],
     "targets": {
-      "low": "$763",
-      "avg": "$1,078",
-      "high": "$1,471",
-      "n": "本站三情景加权 · 卖方一致 $1,545.00"
+      "low": "$657",
+      "avg": "$934",
+      "high": "$1,284",
+      "n": "本站三情景加权 · 卖方一致 $1,200.00"
     },
     "afterHours": {
       "move": "",
