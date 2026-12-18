@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-18 10:00 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-18 10:30 ET · ⚠️ 20 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -13,80 +13,80 @@ export const meta = {
 export const markets = [
   {
     "label": "S&P 500",
-    "value": "7,213.76",
-    "chg": "+0.22%",
+    "value": "7,251.19",
+    "chg": "+0.74%",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "纳斯达克100",
-    "value": "27,361.7",
-    "chg": "-0.18%",
-    "dir": "down",
-    "note": "实时 10:00 ET"
+    "value": "27,491.8",
+    "chg": "+0.29%",
+    "dir": "up",
+    "note": "实时 10:30 ET"
   },
   {
     "label": "DXY",
-    "value": "106.38",
-    "chg": "+0.39%",
+    "value": "106.34",
+    "chg": "+0.35%",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "黄金",
-    "value": "3,650.10",
-    "chg": "-1.10%",
+    "value": "3,654.60",
+    "chg": "-0.98%",
     "dir": "down",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "WTI 原油",
-    "value": "80.84",
-    "chg": "+0.34%",
+    "value": "81.41",
+    "chg": "+1.04%",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "BTC",
-    "value": "44,721",
-    "chg": "-0.11%",
-    "dir": "down",
-    "note": "实时 10:00 ET"
+    "value": "45,088",
+    "chg": "+0.71%",
+    "dir": "up",
+    "note": "实时 10:30 ET"
   },
   {
     "label": "VIX",
-    "value": "19.77",
-    "chg": "-0.62",
+    "value": "19.15",
+    "chg": "-1.24",
     "dir": "down",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 10Y",
-    "value": "4.99%",
-    "chg": "+2.2bp",
+    "value": "4.98%",
+    "chg": "+1.4bp",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.38%",
-    "chg": "+1.9bp",
+    "chg": "+1.3bp",
     "dir": "up",
-    "note": "实时 10:00 ET"
+    "note": "实时 10:30 ET"
   },
   {
     "label": "US 2Y",
     "value": "4.71%",
     "chg": "+4.0bp",
     "dir": "up",
-    "note": "as-of 2026-12-16 · 2s10s +19bp"
+    "note": "as-of 2026-12-16 · 2s10s +18bp"
   },
   {
     "label": "1月加息概率",
-    "value": "82%",
+    "value": "86%",
     "chg": "一周前 71%",
     "dir": "flat",
-    "note": "ZQ 期货自算 · 2026-12-16 ⚠️"
+    "note": "ZQ 期货自算 · 2026-12-17 ⚠️"
   }
 ];
 
@@ -7591,19 +7591,19 @@ export const events = [
     }
   },
   {
-    "id": "avgo-earnings-2027-03-03",
+    "id": "avgo-catalyst-2027-03-03",
     "kind": "earnings",
     "ticker": "AVGO",
     "company": "AVGO",
     "title": "AVGO 财报",
-    "subtitle": "盘后",
+    "subtitle": "FQ1 FY27 财报(日期为公司投资者关系在 12/0",
     "org": "",
     "date": "2027-03-03T16:05:00-05:00",
-    "dateNote": "盘后 · 日期按历史排期推算,公司未官宣",
+    "dateNote": "日期取自论点卡催化剂,未经公司确认",
     "dateConfirmed": false,
     "importance": 3,
     "tags": [
-      "推算日期"
+      "催化剂"
     ],
     "thesis": "",
     "expectations": [],
