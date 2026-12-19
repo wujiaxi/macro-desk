@@ -5,7 +5,7 @@
 export const meta = {
   "title": "宏观 & 财报事件台",
   "subtitle": "前瞻 · 靴子落地 · 倒计时",
-  "updated": "2026-12-19 10:31 ET · ⚠️ 22 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
+  "updated": "2026-12-19 13:18 ET · ⚠️ 22 条告警: 会议日历 [ALERT] isscc: 按 cadence 推算下一场约在 20…",
   "owner": "内部社群版",
   "disclaimer": "本站内容为个人研究记录，不构成投资建议。数据由 skill 卡片的机器可读块自动生成。"
 };
@@ -16,63 +16,63 @@ export const markets = [
     "value": "7,301.33",
     "chg": "+1.43%",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "纳斯达克100",
     "value": "27,826.8",
     "chg": "+1.52%",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "DXY",
     "value": "106.29",
     "chg": "+0.30%",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "黄金",
     "value": "3,677.90",
     "chg": "-0.35%",
     "dir": "down",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "WTI 原油",
     "value": "81.25",
     "chg": "+0.84%",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "BTC",
-    "value": "47,347",
-    "chg": "+3.61%",
+    "value": "46,743",
+    "chg": "+2.29%",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "VIX",
     "value": "17.39",
     "chg": "-3.00",
     "dir": "down",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "US 10Y",
     "value": "4.98%",
     "chg": "+0.8bp",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "US 30Y",
     "value": "5.37%",
     "chg": "+0.8bp",
     "dir": "up",
-    "note": "实时 10:31 ET"
+    "note": "实时 13:18 ET"
   },
   {
     "label": "US 2Y",
@@ -5530,7 +5530,7 @@ export const events = [
     ],
     "actual": [],
     "reaction": [],
-    "verdict": "",
+    "verdict": "名义 beat 但实质 miss? 是(程序 §8.2 未抽到 EPS,本条按 EX-99.1 原文人工判,未写入程序区):非GAAP 稀释 EPS 39.93(Quarterly Financial Results 表 Diluted earnings per share 行非GAAP 列) vs 卖方一致 38.288 → 名义 beat 约 +4.3%;高于上季指引上沿 39.15 → 打满了指引;但低于买方 bar 43.886(约 -9%)→ 相对买方 bar 实质 miss。四条 bar 过了三条,只差买方那条 —— 正是 §1 预先写的「beat 却跌概率最高的配置」。⚠️ 口径:本季起非GAAP 剔除股权投资损益(对账表「(Gain) loss on equity investments, net (1,537)」),GAAP 41.19 高于非GAAP 39.93;卖方一致是否已同步新口径未核 我错在哪(整体):财报本身落在 Base(三项指引几乎全中),错在股价在落地前四天就把 Bull 兑现了 —— 卡片锚在 12-11 的 756.75,12-17 已收 859.81,卡上写的「站上 798.59 就重跑」12-16 已触发却没人重跑;主导力量是抢跑 + 收入指引 68B 低于买方约 70B 的 whisper,被压制的是全线超指引的基本面;没列到的是落地前的价格路径、买方收入 whisper、「是否重申逐季环比增长」与「毛利率持平 = 见顶」的读法。另:程序判的「事件定价失败 = 是」用的是盘中价 772.91,按收盘 806.37(-6.22%)实际在隐含 ±7.88% 之内。细节: 反应函数要不要改:函数本身不改 —— 本季是「beat 却跌、指引定价」的又一例,属于确认而不是偏差;按收盘口径 -6.22% 在隐含 ±7.88% 内、也接近近 8 季绝对波动中位 5.9%(§5),尺度也不改。要改的是流程:建卡与落地之间价格穿过卡片自己写的失效条件时,落地前必须按新收盘重跑 earnings_setup.py / move_model.py 并重写三情景价位(本次 12-16 已触发、未执行)。另记一条待观察:买方 whisper 的阈值若有具名来源,下张 MU 卡应作为一条单列 bar 写进 §3,而不只用历史 beat 校准的 EPS 买方 bar 是否同步 thesis 卡:已同步,无需再动结构 —— ~/thesis/MU.md 已开 v5,催化剂归档表 2026-12-17 行已写(FQ1 636.1 亿、毛利率指引约 87%、未重申逐季环比增长);pillar 状态:财报未证伪任何一根,SCA、HBM 两根加固,倍数层的情景切换发生在 11/05 而不在财报日。须修正一处口径:该行写「T+1 盘中约 -6.2%」,实际应为收盘 -6.22%(806.37,fetch_prices.py),由 /thesis-tracker 改;本次未改 MU.md。本 skill 不改目标价",
     "history": [
       {
         "when": "2026-06-24",
