@@ -48,8 +48,8 @@ export const markets = [
   },
   {
     "label": "BTC",
-    "value": "46,743",
-    "chg": "+2.29%",
+    "value": "46,724",
+    "chg": "+2.25%",
     "dir": "up",
     "note": "实时 13:18 ET"
   },
